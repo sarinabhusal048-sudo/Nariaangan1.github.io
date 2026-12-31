@@ -4,2340 +4,902 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>Nari Aangan | Traditional Women's Fashion Nepal</title>
-
-<meta name="description" content="Shop elegant sarees, kurtas, Dhaka-inspired fashion and traditional women's wear at Nari Aangan, Butwal, Nepal.">
+<meta name="description" content="Nari Aangan - Discover beautiful traditional sarees, kurtas and ethnic wear. Heritage, worn today.">
+<meta name="theme-color" content="#8E1B2E">
+<title>Nari Aangan | Heritage, Worn Today</title>
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Mukta:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 
 <style>
-:root {
---crimson:#8E1B2E;
---marigold:#E0A526;
---ivory:#FAF6EE;
---green:#1F4D3A;
---charcoal:#2B2B2B;
---white:#fff;
---muted:#777;
---border:#e8ded0;
---heading:'Cormorant Garamond',serif;
---body:'Mukta',sans-serif;
-}
-
-* {
-margin:0;
-padding:0;
-box-sizing:border-box;
-}
-
-html {
-scroll-behavior:smooth;
-}
-
-body {
-background:var(--ivory);
-color:var(--charcoal);
-font-family:var(--body);
-line-height:1.65;
-}
-
-button,input,select,textarea {
-font:inherit;
-}
-
-button {
-cursor:pointer;
-}
-
-a {
-text-decoration:none;
-color:inherit;
-}
-
-img {
-display:block;
-max-width:100%;
-}
-
-.container {
-width:92%;
-max-width:1240px;
-margin:auto;
-}
-
-.section {
-padding:75px 0;
-}
-
-.heading {
-text-align:center;
-margin-bottom:40px;
-}
-
-.heading h2 {
-font-family:var(--heading);
-font-size:clamp(36px,5vw,55px);
-font-weight:500;
-}
-
-.heading p {
-color:var(--muted);
-}
-
-.eyebrow {
-color:var(--crimson);
-letter-spacing:3px;
-font-size:12px;
-text-transform:uppercase;
-}
-
-.btn {
-background:var(--crimson);
-color:white;
-border:1px solid var(--crimson);
-padding:12px 23px;
-display:inline-block;
-transition:.3s;
-}
-
-.btn:hover {
-background:var(--green);
-border-color:var(--green);
-}
-
-.outline {
-background:transparent;
-color:var(--crimson);
-}
-
-.dhaka-border {
-height:7px;
-background:repeating-linear-gradient(
-135deg,
-var(--crimson) 0 4px,
-var(--marigold) 4px 8px,
-var(--green) 8px 12px
-);
-}
-
-/* HEADER */
-
-.announcement {
-background:var(--green);
-color:white;
-text-align:center;
-padding:8px;
-font-size:12px;
-letter-spacing:1px;
-}
-
-header {
-position:sticky;
-top:0;
-z-index:100;
-background:var(--ivory);
-box-shadow:0 2px 12px #0000000c;
-}
-
-.header {
-min-height:78px;
-display:flex;
-align-items:center;
-justify-content:space-between;
-gap:15px;
-}
-
-.logo {
-font-family:var(--heading);
-font-size:35px;
-font-weight:700;
-color:var(--crimson);
-line-height:1;
-}
-
-.logo small {
-display:block;
-font-family:var(--body);
-font-size:9px;
-letter-spacing:3px;
-color:var(--green);
-text-align:center;
-}
-
-nav {
-display:flex;
-gap:20px;
-font-size:14px;
-}
-
-nav a:hover {
-color:var(--crimson);
-}
-
-.header-actions {
-display:flex;
-align-items:center;
-gap:12px;
-}
-
-.header-actions button {
-border:0;
-background:transparent;
-font-size:21px;
-}
-
-.header-actions select {
-background:transparent;
-border:1px solid var(--border);
-padding:5px;
-}
-
-.mobile-menu {
-display:none;
-}
-
-.mobile-nav {
-display:none;
-padding:15px 4%;
-border-top:1px solid var(--border);
-}
-
-.mobile-nav.active {
-display:grid;
-gap:12px;
-}
-
-/* HERO */
-
-.hero {
-min-height:600px;
-background:
-linear-gradient(90deg,#211511bd,#21151130),
-url('https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&w=2000&q=85')
-center 35%/cover;
-display:flex;
-align-items:center;
-color:white;
-}
-
-.hero-content {
-max-width:570px;
-padding:65px 0;
-}
-
-.hero h1 {
-font-family:var(--heading);
-font-size:clamp(60px,8vw,94px);
-line-height:.95;
-font-weight:500;
-margin:20px 0;
-}
-
-.hero p {
-font-size:17px;
-max-width:430px;
-margin-bottom:27px;
-}
-
-.hero .btn {
-background:var(--marigold);
-color:var(--charcoal);
-border-color:var(--marigold);
-}
-
-/* CATEGORY */
-
-.category-grid {
-display:grid;
-grid-template-columns:repeat(3,1fr);
-gap:22px;
-}
-
-.category-card {
-height:400px;
-position:relative;
-overflow:hidden;
-cursor:pointer;
-}
-
-.category-card img {
-width:100%;
-height:100%;
-object-fit:cover;
-transition:.5s;
-}
-
-.category-card:hover img {
-transform:scale(1.06);
-}
-
-.category-overlay {
-position:absolute;
-inset:0;
-background:linear-gradient(transparent 40%,#000a);
-color:white;
-display:flex;
-flex-direction:column;
-justify-content:end;
-padding:25px;
-}
-
-.category-overlay h3 {
-font-family:var(--heading);
-font-size:39px;
-}
-
-/* OCCASIONS */
-
-.occasion-section {
-background:#f0e8dc;
-}
-
-.occasion-grid {
-display:grid;
-grid-template-columns:repeat(6,1fr);
-gap:15px;
-}
-
-.occasion-card {
-text-align:center;
-cursor:pointer;
-}
-
-.occasion-card img {
-width:100%;
-height:170px;
-object-fit:cover;
-border-radius:50% 50% 0 0;
-}
-
-.occasion-card h3 {
-font-family:var(--heading);
-font-size:22px;
-}
-
-/* PRODUCTS */
-
-.product-grid {
-display:grid;
-grid-template-columns:repeat(4,1fr);
-gap:24px;
-}
-
-.product-card {
-min-width:0;
-}
-
-.product-image {
-position:relative;
-aspect-ratio:3/4;
-overflow:hidden;
-background:#eee5d9;
-}
-
-.product-image img {
-width:100%;
-height:100%;
-object-fit:cover;
-transition:.4s;
-}
-
-.product-card:hover .product-image img {
-transform:scale(1.04);
-}
-
-.product-tag {
-position:absolute;
-top:12px;
-left:12px;
-background:var(--green);
-color:white;
-padding:5px 10px;
-font-size:10px;
-letter-spacing:1px;
-}
-
-.wishlist {
-position:absolute;
-top:12px;
-right:12px;
-border:0;
-background:white;
-border-radius:50%;
-width:35px;
-height:35px;
-font-size:19px;
-}
-
-.product-info {
-padding:12px 0;
-}
-
-.product-info h3 {
-font-family:var(--heading);
-font-size:23px;
-line-height:1.2;
-}
-
-.product-info p {
-font-size:12px;
-color:var(--muted);
-}
-
-.price {
-color:var(--crimson);
-font-weight:700;
-font-size:17px;
-margin:7px 0;
-}
-
-.product-buttons {
-display:flex;
-gap:7px;
-}
-
-.product-buttons button {
-flex:1;
-font-size:12px;
-padding:9px 5px;
-}
-
-/* CRAFT */
-
-.craft {
-background:var(--green);
-color:white;
-}
-
-.craft-grid {
-display:grid;
-grid-template-columns:1fr 1fr;
-gap:55px;
-align-items:center;
-}
-
-.craft-grid img {
-width:100%;
-height:470px;
-object-fit:cover;
-}
-
-.craft h2 {
-font-family:var(--heading);
-font-size:60px;
-line-height:1;
-margin:20px 0;
-}
-
-/* GALLERY */
-
-.gallery {
-display:grid;
-grid-template-columns:repeat(4,1fr);
-gap:12px;
-}
-
-.gallery img {
-width:100%;
-height:270px;
-object-fit:cover;
-}
-
-/* NEWSLETTER */
-
-.newsletter {
-background:#f0e8dc;
-text-align:center;
-padding:65px 0;
-}
-
-.newsletter h2 {
-font-family:var(--heading);
-font-size:45px;
-}
-
-.newsletter form {
-display:flex;
-max-width:480px;
-margin:25px auto 0;
-}
-
-.newsletter input {
-flex:1;
-min-width:0;
-padding:13px;
-border:1px solid var(--border);
-}
-
-/* FOOTER */
-
-footer {
-background:var(--charcoal);
-color:white;
-padding:60px 0 20px;
-}
-
-.footer-grid {
-display:grid;
-grid-template-columns:1.5fr 1fr 1fr 1fr;
-gap:35px;
-}
-
-.footer-grid h3 {
-font-family:var(--heading);
-font-size:24px;
-margin-bottom:15px;
-}
-
-.footer-grid li {
-color:#ccc;
-font-size:13px;
-margin-bottom:9px;
-}
-
-.footer-logo {
-font-family:var(--heading);
-font-size:38px;
-color:var(--marigold);
-}
-
-.copyright {
-border-top:1px solid #555;
-margin-top:40px;
-padding-top:20px;
-font-size:12px;
-display:flex;
-justify-content:space-between;
-}
-
-/* PAGE SYSTEM */
-
-.page {
-display:none;
-min-height:65vh;
-padding:50px 0 80px;
-}
-
-.page.active {
-display:block;
-}
-
-.page-title {
-font-family:var(--heading);
-font-size:52px;
-font-weight:500;
-margin-bottom:10px;
-}
-
-.breadcrumb {
-font-size:12px;
-color:var(--muted);
-margin-bottom:30px;
-}
-
-/* FILTERS */
-
-.catalog-layout {
-display:grid;
-grid-template-columns:230px 1fr;
-gap:30px;
-margin-top:35px;
-}
-
-.filters {
-background:white;
-padding:20px;
-border:1px solid var(--border);
-height:max-content;
-}
-
-.filter-group {
-border-bottom:1px solid var(--border);
-padding:15px 0;
-}
-
-.filter-group h4 {
-margin-bottom:10px;
-}
-
-.filter-group label {
-display:block;
-font-size:13px;
-}
-
-.filter-group input,
-.filter-group select {
-margin-right:6px;
-}
-
-.filter-group input[type=number],
-.filter-group select {
-width:100%;
-padding:8px;
-border:1px solid var(--border);
-margin:5px 0;
-}
-
-/* PRODUCT DETAILS */
-
-.detail-grid {
-display:grid;
-grid-template-columns:1.05fr .95fr;
-gap:50px;
-}
-
-.gallery-main {
-position:relative;
-background:#eee5d9;
-}
-
-.gallery-main img {
-width:100%;
-height:650px;
-object-fit:cover;
-cursor:zoom-in;
-}
-
-.zoom-note {
-position:absolute;
-bottom:12px;
-right:12px;
-background:#ffffffdd;
-padding:6px 12px;
-font-size:11px;
-}
-
-.thumbnails {
-display:grid;
-grid-template-columns:repeat(3,1fr);
-gap:10px;
-margin-top:12px;
-}
-
-.thumbnails img {
-height:125px;
-width:100%;
-object-fit:cover;
-cursor:pointer;
-border:2px solid transparent;
-}
-
-.thumbnails img.selected {
-border-color:var(--crimson);
-}
-
-.detail-info h1 {
-font-family:var(--heading);
-font-size:48px;
-line-height:1.1;
-}
-
-.detail-price {
-font-size:26px;
-color:var(--crimson);
-font-weight:700;
-margin:15px 0;
-}
-
-.detail-info p {
-color:#625e58;
-}
-
-.detail-label {
-display:block;
-font-weight:600;
-margin:19px 0 8px;
-}
-
-.detail-options {
-display:flex;
-gap:9px;
-flex-wrap:wrap;
-}
-
-.detail-options button {
-border:1px solid var(--border);
-background:white;
-padding:9px 16px;
-}
-
-.detail-options button.selected {
-background:var(--green);
-color:white;
-}
-
-.detail-info select,
-.detail-info input {
-width:100%;
-padding:12px;
-border:1px solid var(--border);
-background:white;
-}
-
-.detail-actions {
-display:flex;
-gap:10px;
-margin-top:20px;
-}
-
-.detail-actions button {
-flex:1;
-}
-
-.product-specs {
-margin-top:30px;
-border-top:1px solid var(--border);
-}
-
-.product-specs details {
-padding:15px 0;
-border-bottom:1px solid var(--border);
-}
-
-.product-specs summary {
-font-weight:600;
-cursor:pointer;
-}
-
-.product-specs p {
-margin-top:10px;
-font-size:14px;
-}
-
-.image-description {
-background:white;
-padding:16px;
-margin-top:15px;
-border:1px solid var(--border);
-font-size:13px;
-}
-
-/* CART */
-
-.cart-layout {
-display:grid;
-grid-template-columns:1.5fr 1fr;
-gap:30px;
-}
-
-.cart-item {
-display:grid;
-grid-template-columns:100px 1fr auto;
-gap:15px;
-padding:15px 0;
-border-bottom:1px solid var(--border);
-align-items:center;
-}
-
-.cart-item img {
-width:100px;
-height:125px;
-object-fit:cover;
-}
-
-.cart-item h3 {
-font-family:var(--heading);
-font-size:23px;
-}
-
-.quantity {
-display:flex;
-gap:12px;
-margin-top:8px;
-align-items:center;
-}
-
-.quantity button {
-border:1px solid var(--border);
-background:white;
-padding:3px 10px;
-}
-
-.summary {
-background:white;
-padding:25px;
-border:1px solid var(--border);
-height:max-content;
-}
-
-.summary-row {
-display:flex;
-justify-content:space-between;
-padding:12px 0;
-border-bottom:1px solid var(--border);
-}
-
-/* CHECKOUT */
-
-.checkout-layout {
-display:grid;
-grid-template-columns:1.5fr 1fr;
-gap:30px;
-}
-
-.checkout-form {
-background:white;
-padding:25px;
-}
-
-.form-group {
-margin-bottom:17px;
-}
-
-.form-group label {
-display:block;
-font-size:13px;
-font-weight:600;
-margin-bottom:5px;
-}
-
-.form-group input,
-.form-group textarea,
-.form-group select {
-width:100%;
-padding:12px;
-border:1px solid var(--border);
-}
-
-.form-row {
-display:grid;
-grid-template-columns:1fr 1fr;
-gap:15px;
-}
-
-.payment {
-padding:13px;
-border:1px solid var(--border);
-margin:9px 0;
-}
-
-/* SIZE GUIDE */
-
-.size-table {
-width:100%;
-border-collapse:collapse;
-margin-top:20px;
-background:white;
-}
-
-.size-table th,
-.size-table td {
-border:1px solid var(--border);
-padding:12px;
-text-align:left;
-}
-
-/* OTHER */
-
-.content-box {
-background:white;
-padding:28px;
-margin-top:20px;
-border:1px solid var(--border);
-}
-
-.chat {
-position:fixed;
-bottom:20px;
-right:20px;
-background:var(--green);
-color:white;
-padding:13px 19px;
-border-radius:40px;
-z-index:99;
-}
-
-@media(max-width:950px) {
-.product-grid {
-grid-template-columns:repeat(3,1fr);
-}
-.occasion-grid {
-grid-template-columns:repeat(3,1fr);
-}
-.footer-grid {
-grid-template-columns:repeat(2,1fr);
-}
-}
-
-@media(max-width:700px) {
-nav {
-display:none;
-}
-.mobile-menu {
-display:block;
-border:0;
-background:transparent;
-font-size:24px;
-}
-.hero {
-min-height:510px;
-background-position:60% center;
-}
-.hero h1 {
-font-size:58px;
-}
-.category-grid {
-grid-template-columns:repeat(2,1fr);
-gap:12px;
-}
-.category-card {
-height:260px;
-}
-.category-overlay h3 {
-font-size:27px;
-}
-.occasion-grid {
-grid-template-columns:repeat(3,1fr);
-}
-.occasion-card img {
-height:115px;
-}
-.product-grid {
-grid-template-columns:repeat(2,minmax(0,1fr));
-gap:15px 10px;
-}
-.product-buttons {
-flex-direction:column;
-}
-.craft-grid,
-.detail-grid,
-.cart-layout,
-.checkout-layout,
-.catalog-layout {
-grid-template-columns:1fr;
-}
-.craft-grid img {
-height:320px;
-}
-.craft h2 {
-font-size:44px;
-}
-.gallery {
-grid-template-columns:repeat(2,1fr);
-}
-.gallery img {
-height:200px;
-}
-.gallery-main img {
-height:470px;
-}
-.thumbnails img {
-height:95px;
-}
-.detail-info h1 {
-font-size:40px;
-}
-.footer-grid {
-grid-template-columns:repeat(2,1fr);
-}
-.cart-item {
-grid-template-columns:80px 1fr;
-}
-.cart-item>strong {
-grid-column:2;
-}
-}
-
-@media(max-width:400px) {
-.logo {
-font-size:28px;
-}
-.header-actions {
-gap:7px;
-}
-.header-actions select {
-max-width:65px;
-}
-.occasion-card h3 {
-font-size:17px;
-}
-.form-row {
-grid-template-columns:1fr;
-}
+:root{
+  --red:#8E1B2E;
+  --gold:#E0A526;
+  --ivory:#FAF6EE;
+  --green:#1F4D3A;
+  --dark:#2B2B2B;
+  --muted:#77716B;
+  --white:#fff;
+  --line:#e8dfd2;
+  --shadow:0 12px 35px rgba(43,25,20,.10);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  background:var(--ivory);
+  color:var(--dark);
+  font-family:'Mukta',sans-serif;
+  overflow-x:hidden;
+}
+button,input,select,textarea{font:inherit}
+button{cursor:pointer}
+a{color:inherit;text-decoration:none}
+img{display:block;width:100%;object-fit:cover}
+.container{width:min(1200px,92%);margin:auto}
+.section{padding:75px 0}
+.section-heading{text-align:center;margin-bottom:35px}
+.eyebrow{
+  color:var(--red);text-transform:uppercase;letter-spacing:3px;
+  font-size:12px;font-weight:700
+}
+.section-heading h2{
+  font-family:'Cormorant Garamond',serif;font-size:clamp(35px,5vw,52px);
+  font-weight:600;margin:7px 0
+}
+.section-heading p{color:var(--muted);max-width:600px;margin:auto}
+.topbar{
+  background:var(--green);color:white;text-align:center;
+  padding:8px;font-size:12px;letter-spacing:1px
+}
+.header{
+  position:sticky;top:0;z-index:100;background:rgba(250,246,238,.97);
+  border-bottom:1px solid var(--line);backdrop-filter:blur(12px)
+}
+.nav{
+  min-height:78px;display:flex;align-items:center;
+  justify-content:space-between;gap:20px
+}
+.logo{display:flex;align-items:center;gap:10px}
+.logo-mark{
+  width:42px;height:42px;border:1px solid var(--gold);
+  border-radius:50%;display:grid;place-items:center;
+  color:var(--red);font-family:'Cormorant Garamond',serif;font-size:25px
+}
+.logo-name{font-family:'Cormorant Garamond',serif;font-size:28px;
+  color:var(--red);font-weight:700;line-height:1}
+.logo small{display:block;font-size:9px;letter-spacing:2px;color:var(--green)}
+.nav-links{display:flex;align-items:center;gap:25px}
+.nav-links a{font-size:14px;font-weight:600;transition:.2s}
+.nav-links a:hover{color:var(--red)}
+.nav-actions{display:flex;align-items:center;gap:12px}
+.icon-btn{
+  border:0;background:transparent;font-size:20px;color:var(--dark);
+  position:relative;padding:7px
+}
+.count{
+  position:absolute;right:0;top:0;background:var(--red);color:white;
+  border-radius:50%;font-size:10px;width:17px;height:17px;
+  display:grid;place-items:center
+}
+.menu-toggle{display:none}
+.hero{
+  min-height:620px;position:relative;display:flex;align-items:center;
+  background:
+  linear-gradient(90deg,rgba(28,19,16,.78),rgba(28,19,16,.12)),
+  url('https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&w=2000&q=90') center 35%/cover;
+  color:white
+}
+.hero-content{max-width:650px;padding:90px 0}
+.hero .eyebrow{color:#f2c96e}
+.hero h1{
+  font-family:'Cormorant Garamond',serif;
+  font-size:clamp(52px,8vw,90px);line-height:.98;
+  font-weight:500;margin:18px 0
+}
+.hero p{font-size:17px;max-width:490px;color:#f3e9df;line-height:1.8}
+.hero-buttons{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;
+  padding:13px 25px;border:1px solid var(--red);
+  background:var(--red);color:white;font-weight:700;
+  letter-spacing:.4px;transition:.25s
+}
+.btn:hover{background:#681322;transform:translateY(-2px)}
+.btn-outline{background:transparent;border-color:white;color:white}
+.btn-outline:hover{background:white;color:var(--red)}
+.btn-gold{background:var(--gold);border-color:var(--gold);color:#2b2112}
+.ornament{
+  height:10px;background:repeating-linear-gradient(135deg,
+  var(--gold) 0 5px,transparent 5px 10px);
+  opacity:.65
+}
+.category-grid{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:18px
+}
+.category-card{position:relative;overflow:hidden;min-height:330px;color:white}
+.category-card img{height:330px;transition:transform .6s}
+.category-card:hover img{transform:scale(1.07)}
+.category-card:after{
+  content:"";position:absolute;inset:0;
+  background:linear-gradient(0deg,rgba(20,10,8,.78),transparent 65%)
+}
+.category-info{position:absolute;z-index:1;bottom:22px;left:22px}
+.category-info h3{font:600 30px 'Cormorant Garamond',serif}
+.category-info span{font-size:12px;letter-spacing:1px}
+.product-toolbar{
+  display:flex;justify-content:space-between;align-items:center;
+  gap:12px;flex-wrap:wrap;margin-bottom:25px
+}
+.filters{display:flex;gap:9px;flex-wrap:wrap}
+.filters select,.search-box{
+  border:1px solid var(--line);background:white;padding:10px 13px;
+  color:var(--dark);outline:none
+}
+.search-box{min-width:220px}
+.product-grid{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:24px
+}
+.product-card{background:white;position:relative;box-shadow:0 3px 15px rgba(0,0,0,.035)}
+.product-image{height:330px;position:relative;overflow:hidden;background:#eee}
+.product-image img{height:100%;transition:transform .5s}
+.product-card:hover .product-image img{transform:scale(1.05)}
+.product-tag{
+  position:absolute;top:13px;left:13px;background:var(--green);
+  color:white;padding:5px 10px;font-size:10px;letter-spacing:1px
+}
+.wish{
+  position:absolute;right:12px;top:12px;width:35px;height:35px;
+  border:0;border-radius:50%;background:white;font-size:18px
+}
+.wish.active{color:var(--red)}
+.product-info{padding:16px}
+.product-type{font-size:10px;color:var(--green);letter-spacing:1.5px;text-transform:uppercase}
+.product-info h3{
+  font:600 23px 'Cormorant Garamond',serif;margin:5px 0
+}
+.product-info p{font-size:12px;color:var(--muted)}
+.price{font-weight:700;color:var(--red);margin-top:9px;font-size:16px}
+.old-price{text-decoration:line-through;color:#aaa;font-size:12px;margin-left:6px}
+.card-actions{display:flex;gap:8px;margin-top:13px}
+.card-actions button{
+  flex:1;padding:9px 6px;border:1px solid var(--red);
+  background:white;color:var(--red);font-size:12px;font-weight:700
+}
+.card-actions button:first-child{background:var(--red);color:white}
+.empty-state{padding:30px;text-align:center;color:var(--muted);grid-column:1/-1}
+.occasion-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.occasion{
+  position:relative;height:350px;overflow:hidden;color:white
+}
+.occasion img{height:100%;transition:.5s}
+.occasion:hover img{transform:scale(1.05)}
+.occasion:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#1d100cbb,transparent 75%)}
+.occasion div{position:absolute;z-index:1;bottom:25px;left:25px}
+.occasion h3{font:600 34px 'Cormorant Garamond',serif}
+.occasion p{font-size:12px;letter-spacing:1px}
+.story{
+  display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:center
+}
+.story-image{position:relative;padding:0 20px 20px 0}
+.story-image img{height:510px}
+.story-image:after{
+  content:"";position:absolute;right:0;bottom:0;width:65%;
+  height:70%;border:2px solid var(--gold);z-index:-1
+}
+.story-copy h2{
+  font:600 clamp(38px,5vw,56px)/1.05 'Cormorant Garamond',serif;
+  margin:12px 0 20px
+}
+.story-copy p{color:var(--muted);line-height:1.9;margin-bottom:15px}
+.story-points{display:grid;grid-template-columns:1fr 1fr;gap:15px;margin:25px 0}
+.story-point{border-left:2px solid var(--gold);padding-left:12px}
+.story-point strong{display:block;color:var(--red);font:600 22px 'Cormorant Garamond',serif}
+.story-point span{font-size:12px;color:var(--muted)}
+.banner{
+  min-height:370px;display:flex;align-items:center;color:white;
+  background:linear-gradient(90deg,rgba(25,20,13,.8),rgba(25,20,13,.15)),
+  url('https://images.unsplash.com/photo-1583391733956-6c78276477e1?auto=format&fit=crop&w=1800&q=85') center/cover;
+}
+.banner-content{max-width:550px;padding:55px 0}
+.banner h2{font:600 52px/1 'Cormorant Garamond',serif;margin:12px 0}
+.banner p{line-height:1.8;color:#f5eee6;margin-bottom:22px}
+.testimonial-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.review{background:white;padding:25px;box-shadow:var(--shadow)}
+.review-stars{color:var(--gold);letter-spacing:3px}
+.review p{font:italic 19px 'Cormorant Garamond',serif;margin:15px 0;line-height:1.5}
+.review strong{font-size:13px;color:var(--green)}
+.gallery-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:10px}
+.gallery-grid img{height:230px}
+.newsletter{
+  background:var(--green);color:white;padding:55px 20px;text-align:center
+}
+.newsletter h2{font:600 42px 'Cormorant Garamond',serif}
+.newsletter p{color:#e2e8df;margin:8px 0 20px}
+.newsletter-form{display:flex;max-width:480px;margin:auto}
+.newsletter-form input{flex:1;min-width:0;padding:13px;border:0;outline:0}
+.newsletter-form button{border:0;background:var(--gold);padding:0 20px;font-weight:700}
+.footer{background:#211d1a;color:#eee;padding:55px 0 20px}
+.footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:35px}
+.footer h3{font:600 25px 'Cormorant Garamond',serif;margin-bottom:15px;color:#f0c76a}
+.footer p,.footer a{font-size:13px;color:#c9c2ba;line-height:2}
+.footer a{display:block}
+.footer a:hover{color:white}
+.footer-bottom{border-top:1px solid #4b413a;margin-top:35px;padding-top:18px;
+  display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;
+  font-size:11px;color:#aaa}
+.overlay{
+  position:fixed;inset:0;background:#0008;z-index:200;
+  display:none;justify-content:flex-end
+}
+.overlay.show{display:flex}
+.drawer{
+  background:var(--ivory);height:100%;width:min(460px,100%);
+  padding:25px;overflow:auto;box-shadow:var(--shadow)
+}
+.drawer-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:20px}
+.drawer-head h2{font:600 32px 'Cormorant Garamond',serif}
+.close-btn{border:0;background:none;font-size:27px}
+.cart-item{display:grid;grid-template-columns:85px 1fr auto;gap:13px;
+  padding:13px 0;border-bottom:1px solid var(--line)}
+.cart-item img{height:100px}
+.cart-item h4{font:600 19px 'Cormorant Garamond',serif}
+.cart-item small{color:var(--muted)}
+.quantity{display:flex;gap:8px;align-items:center;margin-top:8px}
+.quantity button{width:24px;height:24px;border:1px solid var(--line);background:white}
+.cart-total{display:flex;justify-content:space-between;font-weight:700;
+  font-size:18px;margin:20px 0}
+.full{width:100%}
+.modal{
+  display:none;position:fixed;inset:0;background:#0009;z-index:250;
+  align-items:center;justify-content:center;padding:20px
+}
+.modal.show{display:flex}
+.modal-box{
+  background:var(--ivory);width:min(850px,100%);max-height:90vh;
+  overflow:auto;padding:25px;position:relative
+}
+.modal-close{position:absolute;right:18px;top:15px;border:0;background:none;font-size:26px}
+.product-detail{display:grid;grid-template-columns:1fr 1fr;gap:28px;padding-top:25px}
+.detail-image img{height:500px}
+.detail-copy h2{font:600 38px 'Cormorant Garamond',serif;margin:10px 0}
+.detail-copy p{color:var(--muted);line-height:1.8;margin:13px 0}
+.detail-price{font-size:24px;color:var(--red);font-weight:700}
+.detail-options{margin:18px 0}
+.detail-options label{display:block;font-size:12px;font-weight:700;margin-bottom:7px}
+.detail-options select{padding:10px;width:100%;border:1px solid var(--line);background:white}
+.detail-copy ul{padding-left:18px;color:var(--muted);font-size:13px;line-height:2}
+.checkout-form{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.checkout-form input,.checkout-form select,.checkout-form textarea{
+  width:100%;padding:12px;border:1px solid var(--line);background:white
+}
+.checkout-form textarea{grid-column:1/-1;min-height:80px}
+.checkout-form .full{grid-column:1/-1}
+.info-page{display:none;padding:65px 0;min-height:60vh}
+.info-page.active{display:block}
+.info-page h1{font:600 50px 'Cormorant Garamond',serif;color:var(--red)}
+.info-page p{max-width:800px;line-height:1.9;color:var(--muted);margin:15px 0}
+.info-image{height:350px;margin:25px 0}
+#homePage{display:block}
+#homePage.hidden{display:none}
+.toast{
+  position:fixed;bottom:20px;left:50%;transform:translateX(-50%);
+  background:var(--green);color:white;padding:12px 22px;
+  z-index:400;opacity:0;pointer-events:none;transition:.3s
+}
+.toast.show{opacity:1}
+@media(max-width:950px){
+  .nav-links{gap:13px}
+  .product-grid{grid-template-columns:repeat(3,1fr)}
+  .category-grid{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:700px){
+  .topbar{font-size:10px}
+  .nav{min-height:68px}
+  .menu-toggle{display:block}
+  .nav-links{
+    display:none;position:absolute;top:68px;left:0;right:0;
+    background:var(--ivory);padding:20px;flex-direction:column;
+    align-items:flex-start;border-bottom:1px solid var(--line)
+  }
+  .nav-links.open{display:flex}
+  .logo-name{font-size:24px}
+  .hero{min-height:570px;background-position:60% center}
+  .hero-content{padding:70px 0}
+  .hero h1{font-size:57px}
+  .section{padding:55px 0}
+  .product-grid{grid-template-columns:repeat(2,1fr);gap:12px}
+  .product-image{height:250px}
+  .product-info{padding:12px}
+  .product-info h3{font-size:19px}
+  .card-actions{flex-direction:column}
+  .occasion-grid{grid-template-columns:1fr}
+  .occasion{height:300px}
+  .story{grid-template-columns:1fr;gap:30px}
+  .story-image img{height:380px}
+  .testimonial-grid{grid-template-columns:1fr}
+  .gallery-grid{grid-template-columns:repeat(2,1fr)}
+  .gallery-grid img{height:190px}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .product-detail{grid-template-columns:1fr}
+  .detail-image img{height:360px}
+  .checkout-form{grid-template-columns:1fr}
+  .checkout-form textarea,.checkout-form .full{grid-column:auto}
+}
+@media(max-width:420px){
+  .product-grid{grid-template-columns:1fr 1fr}
+  .product-image{height:205px}
+  .product-info h3{font-size:17px}
+  .filters{width:100%}
+  .filters select{flex:1;min-width:0}
+  .search-box{width:100%}
+  .footer-grid{grid-template-columns:1fr}
 }
 </style>
 </head>
 
 <body>
+<div class="topbar">✦ FREE DELIVERY ON SELECTED ORDERS · CELEBRATING THE BEAUTY OF TRADITION ✦</div>
 
-<div class="announcement">
-NARI AANGAN · BUTWAL, NEPAL · HERITAGE, WORN TODAY
-</div>
+<header class="header">
+  <div class="container nav">
+    <a href="#" class="logo" onclick="showPage('home');return false">
+      <span class="logo-mark">ना</span>
+      <span><span class="logo-name">Nari Aangan</span><small>HERITAGE, WORN TODAY</small></span>
+    </a>
 
-<header>
-<div class="container header">
+    <nav class="nav-links" id="navLinks">
+      <a href="#home" onclick="showPage('home')">Home</a>
+      <a href="#collections" onclick="showPage('home')">Collections</a>
+      <a href="#products" onclick="showPage('home')">Shop</a>
+      <a href="#story" onclick="showPage('home')">Our Story</a>
+      <a href="#contact" onclick="showPage('contact')">Contact</a>
+    </nav>
 
-<button class="mobile-menu" onclick="toggleMenu()">☰</button>
-
-<a href="#" class="logo" onclick="showPage('home')">
-Nari Aangan
-<small>HERITAGE · WORN TODAY</small>
-</a>
-
-<nav>
-<a href="#" onclick="showPage('home')">Home</a>
-<a href="#" onclick="openCategory('Sarees')">Sarees</a>
-<a href="#" onclick="openCategory('Kurtas')">Kurtas</a>
-<a href="#" onclick="openCategory('Dhaka')">Dhaka</a>
-<a href="#" onclick="openCategory('Wedding')">Wedding</a>
-<a href="#" onclick="showPage('about')">Our Story</a>
-</nav>
-
-<div class="header-actions">
-
-<select id="currency" onchange="renderAll()">
-<option value="NPR">NPR</option>
-<option value="INR">INR</option>
-<option value="USD">USD</option>
-</select>
-
-<button onclick="showPage('wishlist')">♡</button>
-
-<button onclick="showPage('cart')">
-♧ <span id="cartCount">0</span>
-</button>
-
-</div>
-</div>
-
-<div class="mobile-nav" id="mobileNav">
-<a href="#" onclick="showPage('home')">Home</a>
-<a href="#" onclick="openCategory('Sarees')">Sarees</a>
-<a href="#" onclick="openCategory('Kurtas')">Kurtas</a>
-<a href="#" onclick="openCategory('Dhaka')">Dhaka</a>
-<a href="#" onclick="openCategory('Wedding')">Wedding</a>
-<a href="#" onclick="showPage('about')">Our Story</a>
-<a href="#" onclick="showPage('contact')">Contact</a>
-</div>
+    <div class="nav-actions">
+      <button class="icon-btn" aria-label="Wishlist" onclick="showWishlist()">♡<span class="count" id="wishCount">0</span></button>
+      <button class="icon-btn" aria-label="Shopping cart" onclick="openCart()">🛍<span class="count" id="cartCount">0</span></button>
+      <button class="icon-btn menu-toggle" aria-label="Menu" onclick="toggleMenu()">☰</button>
+    </div>
+  </div>
 </header>
 
-<div class="dhaka-border"></div>
+<main id="homePage">
+<section class="hero" id="home">
+  <div class="container hero-content">
+    <div class="eyebrow">A celebration of timeless craftsmanship</div>
+    <h1>Tradition<br>with a touch<br>of today.</h1>
+    <p>Discover graceful sarees, beautiful kurtas and thoughtfully selected ethnic wear inspired by the colours and stories of South Asian heritage.</p>
+    <div class="hero-buttons">
+      <a href="#products" class="btn">Explore Collection</a>
+      <a href="#story" class="btn btn-outline">Our Story</a>
+    </div>
+  </div>
+</section>
+<div class="ornament"></div>
 
-<main>
+<section class="section" id="collections">
+  <div class="container">
+    <div class="section-heading">
+      <div class="eyebrow">Find your expression</div>
+      <h2>Shop Our Collections</h2>
+      <p>Pieces for celebrations, everyday moments and everything in between.</p>
+    </div>
 
-<!-- HOME -->
+    <div class="category-grid">
+      <a class="category-card" href="#products" onclick="filterCategory('Saree')">
+        <img src="https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&w=900&q=85" alt="Traditional saree fashion">
+        <div class="category-info"><h3>Sarees</h3><span>EXPLORE THE COLLECTION →</span></div>
+      </a>
+      <a class="category-card" href="#products" onclick="filterCategory('Kurta')">
+        <img src="https://images.unsplash.com/photo-1583391733956-6c78276477e1?auto=format&fit=crop&w=900&q=85" alt="Elegant ethnic clothing">
+        <div class="category-info"><h3>Kurtas</h3><span>COMFORT MEETS CRAFT →</span></div>
+      </a>
+      <a class="category-card" href="#products" onclick="filterCategory('Occasion')">
+        <img src="https://images.unsplash.com/photo-1597983073493-88cd35cf93b0?auto=format&fit=crop&w=900&q=85" alt="Festive ethnic fashion">
+        <div class="category-info"><h3>Occasion Wear</h3><span>MAKE IT MEMORABLE →</span></div>
+      </a>
+      <a class="category-card" href="#products" onclick="filterCategory('Everyday')">
+        <img src="https://images.unsplash.com/photo-1617627143750-d86bc21e42bb?auto=format&fit=crop&w=900&q=85" alt="Contemporary women's fashion">
+        <div class="category-info"><h3>Everyday Edit</h3><span>BEAUTY IN EVERY DAY →</span></div>
+      </a>
+    </div>
+  </div>
+</section>
 
-<section class="page active" id="home" style="padding:0">
+<section class="section" id="products" style="background:#f1eade">
+  <div class="container">
+    <div class="section-heading">
+      <div class="eyebrow">Handpicked with love</div>
+      <h2>Discover Our Pieces</h2>
+      <p>Explore our sample collection of traditional and contemporary styles.</p>
+    </div>
 
-<section class="hero">
-<div class="container">
-<div class="hero-content">
-<div class="eyebrow" style="color:var(--marigold)">
-The Festive Collection
-</div>
-<h1>Heritage,<br>Worn Today.</h1>
-<p>
-Discover elegant sarees, beautiful kurtas and
-traditional clothing that celebrate South Asian style.
-</p>
-<a class="btn" href="#" onclick="openCategory('All')">
-Shop Collection →
-</a>
-</div>
-</div>
+    <div class="product-toolbar">
+      <div class="filters">
+        <select id="categoryFilter" onchange="renderProducts()">
+          <option value="All">All Categories</option>
+          <option value="Saree">Sarees</option>
+          <option value="Kurta">Kurtas</option>
+          <option value="Occasion">Occasion Wear</option>
+          <option value="Everyday">Everyday</option>
+        </select>
+        <select id="fabricFilter" onchange="renderProducts()">
+          <option value="All">All Fabrics</option>
+          <option value="Silk">Silk</option>
+          <option value="Cotton">Cotton</option>
+          <option value="Chiffon">Chiffon</option>
+          <option value="Organza">Organza</option>
+          <option value="Banarasi">Banarasi</option>
+        </select>
+        <select id="sortFilter" onchange="renderProducts()">
+          <option value="featured">Featured</option>
+          <option value="low">Price: Low to High</option>
+          <option value="high">Price: High to Low</option>
+        </select>
+      </div>
+      <input class="search-box" id="searchInput" type="search" placeholder="Search sarees, kurtas..." oninput="renderProducts()">
+    </div>
+
+    <div class="product-grid" id="productGrid"></div>
+  </div>
 </section>
 
 <section class="section">
-<div class="container">
-<div class="heading">
-<div class="eyebrow">Discover Your Style</div>
-<h2>Shop by Category</h2>
-<p>Pieces for every expression of elegance.</p>
-</div>
-
-<div class="category-grid">
-
-<div class="category-card" onclick="openCategory('Sarees')">
-<img src="https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&w=800&q=85" alt="Saree fashion inspiration">
-<div class="category-overlay">
-<h3>Sarees</h3>
-<span>Explore Collection →</span>
-</div>
-</div>
-
-<div class="category-card" onclick="openCategory('Kurtas')">
-<img src="https://images.unsplash.com/photo-1583391733956-6c78276477e4?auto=format&fit=crop&w=800&q=85" alt="Kurta fashion inspiration">
-<div class="category-overlay">
-<h3>Kurtas</h3>
-<span>Explore Collection →</span>
-</div>
-</div>
-
-<div class="category-card" onclick="openCategory('Dhaka')">
-<img src="https://images.unsplash.com/photo-1597983073493-88cd35cf93e7?auto=format&fit=crop&w=800&q=85" alt="Traditional textile fashion">
-<div class="category-overlay">
-<h3>Dhaka Edit</h3>
-<span>Explore Collection →</span>
-</div>
-</div>
-
-</div>
-</div>
+  <div class="container">
+    <div class="section-heading">
+      <div class="eyebrow">Dress for the moment</div>
+      <h2>Made for Your Moments</h2>
+      <p>Thoughtful looks for the occasions that become treasured memories.</p>
+    </div>
+    <div class="occasion-grid">
+      <a href="#products" class="occasion" onclick="filterCategory('Occasion')">
+        <img src="https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&w=1000&q=85" alt="Wedding saree inspiration">
+        <div><h3>Wedding Stories</h3><p>FOR THE GRAND CELEBRATIONS</p></div>
+      </a>
+      <a href="#products" class="occasion" onclick="filterCategory('Occasion')">
+        <img src="https://images.unsplash.com/photo-1597983073493-88cd35cf93b0?auto=format&fit=crop&w=1000&q=85" alt="Festive ethnic wear">
+        <div><h3>Festive Glow</h3><p>TEEJ · DASHAIN · TIHAR</p></div>
+      </a>
+      <a href="#products" class="occasion" onclick="filterCategory('Everyday')">
+        <img src="https://images.unsplash.com/photo-1617627143750-d86bc21e42bb?auto=format&fit=crop&w=1000&q=85" alt="Everyday women's clothing">
+        <div><h3>Everyday Grace</h3><p>BEAUTIFUL, EFFORTLESS STYLE</p></div>
+      </a>
+    </div>
+  </div>
 </section>
 
-<section class="section occasion-section">
-<div class="container">
-<div class="heading">
-<div class="eyebrow">Made for Your Moments</div>
-<h2>Shop by Occasion</h2>
-</div>
+<section class="section" id="story" style="background:#fff">
+  <div class="container story">
+    <div class="story-image">
+      <img src="https://images.unsplash.com/photo-1583391733956-6c78276477e1?auto=format&fit=crop&w=1100&q=90" alt="Traditional fashion and craftsmanship">
+    </div>
+    <div class="story-copy">
+      <div class="eyebrow">The heart of Nari Aangan</div>
+      <h2>Where heritage finds a home.</h2>
+      <p>Nari Aangan celebrates the beauty of traditional clothing and the confidence of modern women. We believe every garment carries a story: a colour, a craft, a memory or a moment.</p>
+      <p>From graceful sarees to comfortable kurtas, our collection is inspired by the richness of South Asian textiles and the many ways women make tradition their own.</p>
+      <div class="story-points">
+        <div class="story-point"><strong>Tradition</strong><span>Inspired by cultural heritage</span></div>
+        <div class="story-point"><strong>Elegance</strong><span>Timeless, thoughtful style</span></div>
+        <div class="story-point"><strong>Comfort</strong><span>Made for real moments</span></div>
+        <div class="story-point"><strong>Care</strong><span>Personal shopping support</span></div>
+      </div>
+      <a href="#" class="btn" onclick="showPage('about');return false">Read Our Story</a>
+    </div>
+  </div>
+</section>
 
-<div class="occasion-grid">
-<div class="occasion-card" onclick="openCategory('Wedding')">
-<img src="https://images.unsplash.com/photo-1594463750939-ebb28c3f7f75?auto=format&fit=crop&w=400&q=80" alt="Wedding wear inspiration">
-<h3>Wedding</h3>
-</div>
-<div class="occasion-card" onclick="openCategory('Teej')">
-<img src="https://images.unsplash.com/photo-1610030469668-8e9f641aaf3b?auto=format&fit=crop&w=400&q=80" alt="Teej festive wear inspiration">
-<h3>Teej</h3>
-</div>
-<div class="occasion-card" onclick="openCategory('Dashain')">
-<img src="https://images.unsplash.com/photo-1617627143750-d86bc21e42bb?auto=format&fit=crop&w=400&q=80" alt="Dashain clothing inspiration">
-<h3>Dashain</h3>
-</div>
-<div class="occasion-card" onclick="openCategory('Office')">
-<img src="https://images.unsplash.com/photo-1585487000160-6ebcfceb0d03?auto=format&fit=crop&w=400&q=80" alt="Office fashion inspiration">
-<h3>Office</h3>
-</div>
-<div class="occasion-card" onclick="openCategory('Everyday')">
-<img src="https://images.unsplash.com/photo-1583391733981-849840e6e4d5?auto=format&fit=crop&w=400&q=80" alt="Everyday clothing inspiration">
-<h3>Everyday</h3>
-</div>
-<div class="occasion-card" onclick="openCategory('New Arrivals')">
-<img src="https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&w=400&q=80" alt="New arrival fashion inspiration">
-<h3>New Arrivals</h3>
-</div>
-</div>
-</div>
+<section class="banner">
+  <div class="container banner-content">
+    <div class="eyebrow" style="color:#f2c96e">The festive edit</div>
+    <h2>Celebrate every shade of you.</h2>
+    <p>Find something special for the gatherings, rituals and celebrations that bring us together.</p>
+    <a href="#products" class="btn btn-gold">Shop the Edit</a>
+  </div>
 </section>
 
 <section class="section">
-<div class="container">
-<div class="heading">
-<div class="eyebrow">The Current Mood</div>
-<h2>Trending Now</h2>
-<p>Pastels, lightweight drapes and modern silhouettes.</p>
-</div>
-<div class="product-grid" id="trending"></div>
-</div>
+  <div class="container">
+    <div class="section-heading">
+      <div class="eyebrow">Kind words, lovely people</div>
+      <h2>Notes from Our Customers</h2>
+      <p>Example review layouts. Replace these with genuine customer feedback before publishing.</p>
+    </div>
+    <div class="testimonial-grid">
+      <article class="review">
+        <div class="review-stars">★★★★★</div>
+        <p>“The design is so graceful. I love how traditional and modern it feels at the same time.”</p>
+        <strong>— Customer Review</strong>
+      </article>
+      <article class="review">
+        <div class="review-stars">★★★★★</div>
+        <p>“A beautiful collection for festive occasions. The colours are absolutely lovely.”</p>
+        <strong>— Customer Review</strong>
+      </article>
+      <article class="review">
+        <div class="review-stars">★★★★★</div>
+        <p>“I appreciate having elegant pieces that I can wear comfortably and confidently.”</p>
+        <strong>— Customer Review</strong>
+      </article>
+    </div>
+  </div>
 </section>
 
-<section class="section craft">
-<div class="container craft-grid">
-<img src="https://images.unsplash.com/photo-1605000797499-95a51c5269ae?auto=format&fit=crop&w=900&q=85" alt="Textile and traditional craft inspiration">
-<div>
-<div class="eyebrow" style="color:var(--marigold)">The Beauty of Craft</div>
-<h2>Tradition in Every Thread.</h2>
-<p>
-From the geometric character of Dhaka textiles to
-the graceful drape of sarees, traditional clothing
-carries a beautiful visual language across generations.
-</p>
-<p>
-We celebrate the colours, textures and silhouettes
-of South Asian fashion through a contemporary lens.
-</p>
-<a href="#" class="btn" onclick="showPage('about')"
-style="background:var(--marigold);color:#222;border-color:var(--marigold)">
-Discover Our Story →
-</a>
-</div>
-</div>
-</section>
-
-<section class="section">
-<div class="container">
-<div class="heading">
-<div class="eyebrow">Explore Our Selection</div>
-<h2>Featured Products</h2>
-<p>Illustrative products, not verified sales rankings.</p>
-</div>
-<div class="product-grid" id="featured"></div>
-</div>
-</section>
-
-<section class="section">
-<div class="container">
-<div class="heading">
-<div class="eyebrow">Style in Real Life</div>
-<h2>Our Community</h2>
-<p>Real customer photographs will be added with permission.</p>
-</div>
-<div class="content-box" style="text-align:center">
-<h2>Share Your Nari Aangan Look</h2>
-<p>This space is reserved for genuine customer photographs and verified feedback.</p>
-</div>
-</div>
-</section>
-
-<section class="section">
-<div class="container">
-<div class="heading">
-<div class="eyebrow">Follow Our Journey</div>
-<h2>Style Inspiration</h2>
-</div>
-<div class="gallery">
-<img src="https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&w=500&q=80" alt="Saree styling inspiration">
-<img src="https://images.unsplash.com/photo-1583391733956-6c78276477e4?auto=format&fit=crop&w=500&q=80" alt="Kurta styling inspiration">
-<img src="https://images.unsplash.com/photo-1597983073493-88cd35cf93e7?auto=format&fit=crop&w=500&q=80" alt="Traditional fashion inspiration">
-<img src="https://images.unsplash.com/photo-1617627143750-d86bc21e42bb?auto=format&fit=crop&w=500&q=80" alt="Festive clothing inspiration">
-</div>
-</div>
+<section class="section" style="background:#f1eade">
+  <div class="container">
+    <div class="section-heading">
+      <div class="eyebrow">@NARIAANGAN</div>
+      <h2>A Little Inspiration</h2>
+      <p>Traditional textures, beautiful colours and outfits worth celebrating.</p>
+    </div>
+    <div class="gallery-grid">
+      <img src="https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&w=600&q=80" alt="Saree style inspiration">
+      <img src="https://images.unsplash.com/photo-1583391733956-6c78276477e1?auto=format&fit=crop&w=600&q=80" alt="Ethnic wear inspiration">
+      <img src="https://images.unsplash.com/photo-1597983073493-88cd35cf93b0?auto=format&fit=crop&w=600&q=80" alt="Festive fashion inspiration">
+      <img src="https://images.unsplash.com/photo-1617627143750-d86bc21e42bb?auto=format&fit=crop&w=600&q=80" alt="Women's fashion inspiration">
+      <img src="https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?auto=format&fit=crop&w=600&q=80" alt="Fashion outfit inspiration">
+    </div>
+  </div>
 </section>
 
 <section class="newsletter">
-<div class="container">
-<div class="eyebrow">Letters from Nari Aangan</div>
-<h2>A Little Beauty in Your Inbox.</h2>
-<p>Discover new arrivals and seasonal collections.</p>
-<form onsubmit="subscribe(event)">
-<input type="email" placeholder="Your email address" required>
-<button class="btn">Subscribe</button>
-</form>
-</div>
+  <div class="container">
+    <h2>Letters from Nari Aangan</h2>
+    <p>Receive collection updates, styling inspiration and special announcements.</p>
+    <form class="newsletter-form" onsubmit="subscribe(event)">
+      <input type="email" id="newsletterEmail" placeholder="Your email address" required>
+      <button type="submit">SUBSCRIBE</button>
+    </form>
+  </div>
 </section>
-
-</section>
-
-<!-- CATEGORY PAGE -->
-
-<section class="page" id="category">
-<div class="container">
-<div class="breadcrumb">Home / Collections</div>
-<h1 class="page-title" id="categoryTitle">Our Collections</h1>
-<p>Explore our curated selection.</p>
-
-<div class="catalog-layout">
-
-<aside class="filters">
-<h3>Filter Products</h3>
-
-<div class="filter-group">
-<h4>Price NPR</h4>
-<input type="number" id="minPrice" placeholder="Minimum">
-<input type="number" id="maxPrice" placeholder="Maximum">
-</div>
-
-<div class="filter-group">
-<h4>Fabric</h4>
-<label><input type="checkbox" class="fabricFilter" value="Silk"> Silk</label>
-<label><input type="checkbox" class="fabricFilter" value="Cotton"> Cotton</label>
-<label><input type="checkbox" class="fabricFilter" value="Chiffon"> Chiffon</label>
-<label><input type="checkbox" class="fabricFilter" value="Organza"> Organza</label>
-</div>
-
-<div class="filter-group">
-<h4>Colour</h4>
-<select id="colourFilter">
-<option value="">All Colours</option>
-<option>Red</option>
-<option>Green</option>
-<option>Pink</option>
-<option>Blue</option>
-<option>Ivory</option>
-<option>Yellow</option>
-</select>
-</div>
-
-<div class="filter-group">
-<h4>Size</h4>
-<select id="sizeFilter">
-<option value="">All Sizes</option>
-<option>S</option>
-<option>M</option>
-<option>L</option>
-<option>XL</option>
-<option>Free Size</option>
-</select>
-</div>
-
-<div class="filter-group">
-<h4>Availability</h4>
-<label><input type="checkbox" id="stockFilter"> In stock</label>
-</div>
-
-<button class="btn" onclick="applyFilters()">Apply Filters</button>
-<button class="btn outline" onclick="resetFilters()">Clear</button>
-
-</aside>
-
-<div>
-<div style="display:flex;justify-content:space-between;margin-bottom:20px;gap:10px">
-<span id="resultCount"></span>
-<select id="sort" onchange="applyFilters()">
-<option value="default">Recommended</option>
-<option value="low">Price: Low to High</option>
-<option value="high">Price: High to Low</option>
-</select>
-</div>
-<div class="product-grid" id="catalogue"></div>
-</div>
-
-</div>
-</div>
-</section>
-
-<!-- PRODUCT PAGE -->
-
-<section class="page" id="product">
-<div class="container">
-
-<div class="breadcrumb">Home / Collection / Product</div>
-
-<div class="detail-grid">
-
-<div>
-<div class="gallery-main">
-<img id="mainProductImage" src="" alt="">
-<span class="zoom-note">Click image to enlarge</span>
-</div>
-
-<div class="thumbnails" id="productThumbnails"></div>
-
-<div class="image-description">
-<strong>Photograph details</strong>
-<p id="photoDescription"></p>
-</div>
-</div>
-
-<div class="detail-info">
-
-<div class="eyebrow" id="detailCategory"></div>
-
-<h1 id="detailName"></h1>
-
-<div class="detail-price" id="detailPrice"></div>
-
-<p id="detailDescription"></p>
-
-<span class="detail-label">Colour</span>
-<div class="detail-options" id="detailColours"></div>
-
-<span class="detail-label">Available Size</span>
-<div class="detail-options" id="detailSizes"></div>
-
-<span class="detail-label">Quantity</span>
-<input type="number" id="quantity" value="1" min="1" max="10">
-
-<span class="detail-label">Blouse Stitching / Custom Fit</span>
-<select id="stitching">
-<option value="0">No additional stitching</option>
-<option value="1500">Blouse stitching - sample NPR 1,500</option>
-<option value="2000">Custom fitting - sample NPR 2,000</option>
-</select>
-
-<div class="detail-actions">
-<button class="btn" onclick="addCurrentProduct()">Add to Bag</button>
-<button class="btn outline" onclick="addWishlist()">♡ Wishlist</button>
-</div>
-
-<div class="product-specs">
-
-<details open>
-<summary>Product Specifications</summary>
-<p id="detailSpecs"></p>
-</details>
-
-<details>
-<summary>Fabric & Texture</summary>
-<p id="detailFabric"></p>
-</details>
-
-<details>
-<summary>Design & Pattern</summary>
-<p id="detailPattern"></p>
-</details>
-
-<details>
-<summary>Blouse Piece Details</summary>
-<p id="detailBlouse"></p>
-</details>
-
-<details>
-<summary>Care Instructions</summary>
-<p id="detailCare"></p>
-</details>
-
-<details>
-<summary>Delivery Information</summary>
-<p>Delivery estimates depend on destination, inventory and courier availability. Confirm the estimated delivery date before placing your order.</p>
-</details>
-
-<details>
-<summary>Size Guide</summary>
-<a href="#" onclick="showPage('sizeguide')">View Size Guide →</a>
-</details>
-
-</div>
-</div>
-</div>
-</div>
-</section>
-
-<!-- CART -->
-
-<section class="page" id="cart">
-<div class="container">
-<h1 class="page-title">Your Shopping Bag</h1>
-
-<div class="cart-layout">
-<div id="cartItems"></div>
-
-<div class="summary">
-<h2 style="font-family:var(--heading)">Order Summary</h2>
-<div class="summary-row"><span>Subtotal</span><strong id="subtotal"></strong></div>
-<div class="summary-row"><span>Shipping</span><span>To be confirmed</span></div>
-<div class="summary-row"><span>Total</span><strong id="total"></strong></div>
-<button class="btn" style="width:100%;margin-top:20px" onclick="goCheckout()">Proceed to Checkout →</button>
-</div>
-</div>
-</div>
-</section>
-
-<!-- CHECKOUT -->
-
-<section class="page" id="checkout">
-<div class="container">
-<h1 class="page-title">Checkout</h1>
-
-<div class="checkout-layout">
-
-<form class="checkout-form" onsubmit="placeOrder(event)">
-
-<h2 style="font-family:var(--heading)">Delivery Information</h2>
-
-<div class="form-group">
-<label>Full Name *</label>
-<input id="customerName" required>
-</div>
-
-<div class="form-row">
-<div class="form-group">
-<label>Email *</label>
-<input type="email" required>
-</div>
-<div class="form-group">
-<label>Phone *</label>
-<input type="tel" required>
-</div>
-</div>
-
-<div class="form-group">
-<label>Country</label>
-<select>
-<option>Nepal</option>
-<option>India</option>
-<option>Other</option>
-</select>
-</div>
-
-<div class="form-group">
-<label>City *</label>
-<input required placeholder="Butwal">
-</div>
-
-<div class="form-group">
-<label>Delivery Address *</label>
-<textarea rows="3" required></textarea>
-</div>
-
-<h2 style="font-family:var(--heading);margin:20px 0">Payment</h2>
-
-<label class="payment"><input type="radio" name="payment" value="eSewa" required> eSewa</label>
-<label class="payment"><input type="radio" name="payment" value="Khalti"> Khalti</label>
-<label class="payment"><input type="radio" name="payment" value="Fonepay"> Fonepay</label>
-<label class="payment"><input type="radio" name="payment" value="Card"> Card</label>
-<label class="payment"><input type="radio" name="payment" value="COD"> Cash on Delivery (eligible areas only)</label>
-
-<p style="font-size:12px;color:#777">
-Payment methods are demonstration options. Live gateway integration is required.
-</p>
-
-<button class="btn" style="width:100%;margin-top:20px">Place Order</button>
-
-</form>
-
-<div class="summary">
-<h2 style="font-family:var(--heading)">Order Summary</h2>
-<div id="checkoutItems"></div>
-<strong id="checkoutTotal"></strong>
-</div>
-
-</div>
-</div>
-</section>
-
-<!-- WISHLIST -->
-
-<section class="page" id="wishlist">
-<div class="container">
-<h1 class="page-title">My Wishlist</h1>
-<div class="product-grid" id="wishlistProducts"></div>
-</div>
-</section>
-
-<!-- ABOUT -->
-
-<section class="page" id="about">
-<div class="container">
-<div class="craft-grid">
-<div>
-<div class="eyebrow">Welcome to Nari Aangan</div>
-<h1 class="page-title">Heritage, Worn Today.</h1>
-<p>Nari Aangan is a women's fashion store concept based in Butwal, Nepal.</p>
-<br>
-<p>Our collections celebrate sarees, kurtas, traditional textiles and contemporary South Asian clothing.</p>
-<br>
-<p>We believe traditional clothing can feel meaningful, elegant and modern.</p>
-</div>
-<img src="https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&w=900&q=80" alt="Traditional fashion">
-</div>
-</div>
-</section>
-
-<!-- SIZE GUIDE -->
-
-<section class="page" id="sizeguide">
-<div class="container">
-<h1 class="page-title">Size Guide</h1>
-<p>General sample measurements. Confirm each product's actual measurements before ordering.</p>
-
-<div style="overflow-x:auto">
-<table class="size-table">
-<tr><th>Size</th><th>Bust in</th><th>Bust cm</th><th>Waist in</th><th>Waist cm</th></tr>
-<tr><td>S</td><td>34</td><td>86.4</td><td>28</td><td>71.1</td></tr>
-<tr><td>M</td><td>36</td><td>91.4</td><td>30</td><td>76.2</td></tr>
-<tr><td>L</td><td>38</td><td>96.5</td><td>32</td><td>81.3</td></tr>
-<tr><td>XL</td><td>40</td><td>101.6</td><td>34</td><td>86.4</td></tr>
-</table>
-</div>
-</div>
-</section>
-
-<!-- CONTACT -->
-
-<section class="page" id="contact">
-<div class="container">
-<h1 class="page-title">Contact Nari Aangan</h1>
-<div class="content-box">
-<h2>Visit Our Store</h2>
-<p>Butwal, Lumbini Province, Nepal</p>
-<p>Phone: [Add store phone]</p>
-<p>Email: [Add official email]</p>
-<p>WhatsApp: [Add business number]</p>
-<p>Viber: [Add business number]</p>
-</div>
-</div>
-</section>
-
-<!-- RETURNS -->
-
-<section class="page" id="returns">
-<div class="container">
-<h1 class="page-title">Returns & Exchange</h1>
-<div class="content-box">
-<h2>Store Policy</h2>
-<p>This is a policy template. Publish confirmed terms before accepting orders.</p>
-<h2>Returns</h2>
-<p>Specify return period, product condition, receipt requirements and exclusions.</p>
-<h2>Exchange</h2>
-<p>Exchange depends on product availability and confirmed store terms.</p>
-<h2>Custom Orders</h2>
-<p>Publish the confirmed policy for stitched and altered garments.</p>
-</div>
-</div>
-</section>
-
-<!-- TRACKING -->
-
-<section class="page" id="tracking">
-<div class="container">
-<h1 class="page-title">Track Your Order</h1>
-<div class="content-box">
-<form onsubmit="trackOrder(event)">
-<div class="form-group">
-<label>Order Number</label>
-<input required id="trackingNumber">
-</div>
-<div class="form-group">
-<label>Email</label>
-<input type="email" required>
-</div>
-<button class="btn">Track Order</button>
-</form>
-<div id="trackingResult"></div>
-</div>
-</div>
-</section>
-
 </main>
 
-<footer>
-<div class="container">
-<div class="footer-grid">
-<div>
-<div class="footer-logo">Nari Aangan</div>
-<p style="color:#ccc;margin-top:12px">Heritage, worn today.</p>
-<p style="color:#ccc">Traditional and contemporary women's fashion.</p>
-</div>
-<div>
-<h3>Collections</h3>
-<ul>
-<li><a href="#" onclick="openCategory('Sarees')">Sarees</a></li>
-<li><a href="#" onclick="openCategory('Kurtas')">Kurtas</a></li>
-<li><a href="#" onclick="openCategory('Dhaka')">Dhaka</a></li>
-<li><a href="#" onclick="openCategory('Wedding')">Wedding</a></li>
-</ul>
-</div>
-<div>
-<h3>Customer Care</h3>
-<ul>
-<li><a href="#" onclick="showPage('contact')">Contact</a></li>
-<li><a href="#" onclick="showPage('sizeguide')">Size Guide</a></li>
-<li><a href="#" onclick="showPage('tracking')">Track Order</a></li>
-<li><a href="#" onclick="showPage('returns')">Returns</a></li>
-</ul>
-</div>
-<div>
-<h3>Discover</h3>
-<ul>
-<li><a href="#" onclick="showPage('about')">Our Story</a></li>
-<li><a href="https://www.instagram.com/">Instagram</a></li>
-<li><a href="https://www.tiktok.com/">TikTok</a></li>
-<li><a href="#" onclick="showPage('wishlist')">Wishlist</a></li>
-</ul>
-</div>
-</div>
-<div class="copyright">
-<span>© 2026 Nari Aangan. All rights reserved.</span>
-<span>Made with love in Nepal.</span>
-</div>
-</div>
+<section class="info-page" id="infoPage">
+  <div class="container" id="infoContent"></div>
+</section>
+
+<footer class="footer" id="contact">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="logo" style="margin-bottom:17px">
+          <span class="logo-mark" style="background:#fff">ना</span>
+          <span><span class="logo-name" style="color:#f0c76a">Nari Aangan</span><small style="color:#c9c2ba">HERITAGE, WORN TODAY</small></span>
+        </div>
+        <p>Celebrating traditional clothing, thoughtful details and the beauty of every woman. Inspired by heritage, made for today.</p>
+      </div>
+      <div>
+        <h3>Explore</h3>
+        <a href="#products">Shop All</a>
+        <a href="#collections">Sarees</a>
+        <a href="#collections">Kurtas</a>
+        <a href="#story">Our Story</a>
+      </div>
+      <div>
+        <h3>Customer Care</h3>
+        <a href="#" onclick="showPage('size');return false">Size Guide</a>
+        <a href="#" onclick="showPage('shipping');return false">Shipping</a>
+        <a href="#" onclick="showPage('returns');return false">Returns & Exchange</a>
+        <a href="#" onclick="showPage('tracking');return false">Track Order</a>
+      </div>
+      <div>
+        <h3>Get in Touch</h3>
+        <p>Butwal, Nepal</p>
+        <p>Email: hello@nariaangan.com</p>
+        <p>Phone: +977-XXXXXXXXXX</p>
+        <a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram ↗</a>
+        <a href="https://www.facebook.com/" target="_blank" rel="noopener">Facebook ↗</a>
+        <a href="https://wa.me/" target="_blank" rel="noopener">WhatsApp ↗</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="year"></span> Nari Aangan. All rights reserved.</span>
+      <span>Made with love for timeless style.</span>
+    </div>
+  </div>
 </footer>
 
-<a class="chat" href="https://wa.me/" target="_blank" rel="noopener">☏ WhatsApp</a>
+<div class="overlay" id="cartOverlay" onclick="if(event.target===this)closeCart()">
+  <aside class="drawer">
+    <div class="drawer-head">
+      <h2>Your Shopping Bag</h2>
+      <button class="close-btn" onclick="closeCart()">×</button>
+    </div>
+    <div id="cartItems"></div>
+    <div class="cart-total"><span>Total</span><span id="cartTotal">NPR 0</span></div>
+    <button class="btn full" onclick="checkout()">Proceed to Checkout</button>
+    <p style="font-size:11px;color:var(--muted);margin-top:12px">Demo store: checkout does not process a real payment.</p>
+  </aside>
+</div>
+
+<div class="modal" id="productModal" onclick="if(event.target===this)closeProduct()">
+  <div class="modal-box">
+    <button class="modal-close" onclick="closeProduct()">×</button>
+    <div id="productDetail"></div>
+  </div>
+</div>
+
+<div class="modal" id="checkoutModal" onclick="if(event.target===this)closeCheckout()">
+  <div class="modal-box">
+    <button class="modal-close" onclick="closeCheckout()">×</button>
+    <h2 style="font:600 38px 'Cormorant Garamond',serif;margin-bottom:8px">Complete Your Order</h2>
+    <p style="color:var(--muted);margin-bottom:20px">Enter your details. This is a front-end demonstration only.</p>
+    <form class="checkout-form" onsubmit="placeOrder(event)">
+      <input required placeholder="Full name">
+      <input required type="tel" placeholder="Phone number">
+      <input required type="email" placeholder="Email address">
+      <input required placeholder="City / Town">
+      <input required placeholder="Street address" class="full">
+      <select required class="full">
+        <option value="">Select payment method</option>
+        <option>Cash on Delivery (availability to be confirmed)</option>
+        <option>eSewa (integration required)</option>
+        <option>Khalti (integration required)</option>
+        <option>Bank / Card (integration required)</option>
+      </select>
+      <textarea placeholder="Order notes (optional)"></textarea>
+      <button class="btn full" type="submit">Place Demo Order</button>
+    </form>
+  </div>
+</div>
+
+<div class="toast" id="toast"></div>
 
 <script>
-
-/* ==========================================
-   NARI AANGAN PRODUCT DATABASE
-   Each product has 3 individual image views.
-   All product records are sample placeholders.
-========================================== */
-
 const products = [
-
 {
-id:1,
-name:"Crimson Banarasi Saree",
-category:"Sarees",
-fabric:"Silk",
-colour:"Red",
-price:8500,
-sizes:["Free Size"],
-occasion:["Wedding","Dashain"],
-tag:"Wedding Edit",
-stock:true,
-pattern:"Traditional-inspired gold border and decorative motifs.",
-blouse:"Blouse piece inclusion must be confirmed for the actual item.",
-care:"Dry clean recommended. Store folded in a clean, dry fabric bag.",
-description:"An elegant crimson saree concept inspired by classic Banarasi occasion wear. Designed for weddings, celebrations and traditional gatherings.",
-specs:"Illustrative saree product. Suggested drape length: 5.5 metres. Suggested blouse fabric: 0.8 metres, subject to actual inventory.",
-imageDescription:"Main photograph: full-length traditional saree styling. Second photograph: close-up of the border and textile surface. Third photograph: occasion-wear styling inspiration.",
-images:[
-"https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&w=1000&q=85",
-"https://images.unsplash.com/photo-1617627143750-d86bc21e42bb?auto=format&fit=crop&w=1000&q=85",
-"https://images.unsplash.com/photo-1594463750939-ebb28c3f7f75?auto=format&fit=crop&w=1000&q=85"
-]
+ id:1,name:"Crimson Heritage Saree",type:"Saree",fabric:"Silk",
+ price:8500,old:9500,tag:"BESTSELLER",occasion:"Wedding",
+ colour:"Crimson",size:"Free Size",image:"https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&w=900&q=85",
+ description:"A statement-inspired saree look in rich crimson tones. A visual sample for a festive wardrobe.",
+ details:["Traditional-inspired styling","Suggested occasion: Wedding and celebrations","Blouse piece: Confirm with seller","Care: Follow the actual fabric label"]
 },
-
 {
-id:2,
-name:"Rose Pastel Organza Saree",
-category:"Sarees",
-fabric:"Organza",
-colour:"Pink",
-price:6200,
-sizes:["Free Size"],
-occasion:["Wedding","Teej"],
-tag:"Pastel Edit",
-stock:true,
-pattern:"Lightweight translucent texture with delicate decorative detailing.",
-blouse:"Blouse piece availability to be confirmed.",
-care:"Handle gently. Follow the garment's actual care label.",
-description:"A soft blush-pink organza-inspired saree concept for elegant celebrations and special occasions.",
-specs:"Illustrative product. Suggested saree length: 5.5 metres. Actual dimensions to be confirmed.",
-imageDescription:"Main photograph: pastel occasion-wear styling. Detail photograph: close view of the fabric texture. Third photograph: soft festive outfit inspiration.",
-images:[
-"https://images.unsplash.com/photo-1617627143750-d86bc21e42bb?auto=format&fit=crop&w=1000&q=85",
-"https://images.unsplash.com/photo-1610030469668-8e9f641aaf3b?auto=format&fit=crop&w=1000&q=85",
-"https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&w=1000&q=85"
-]
+ id:2,name:"Ivory Gold Elegance",type:"Saree",fabric:"Organza",
+ price:7200,old:0,tag:"NEW",occasion:"Wedding",
+ colour:"Ivory",size:"Free Size",image:"https://images.unsplash.com/photo-1597983073493-88cd35cf93b0?auto=format&fit=crop&w=900&q=85",
+ description:"An elegant light-toned outfit inspiration for intimate celebrations and special gatherings.",
+ details:["Light, elegant visual styling","Suggested occasion: Reception and festive events","Blouse piece: Confirm with seller","Care: Dry clean if required by fabric"]
 },
-
 {
-id:3,
-name:"Classic Dhaka Saree",
-category:"Dhaka",
-fabric:"Cotton",
-colour:"Green",
-price:4800,
-sizes:["Free Size"],
-occasion:["Teej","Dashain"],
-tag:"Dhaka Edit",
-stock:true,
-pattern:"Geometric textile-inspired pattern and traditional colour combination.",
-blouse:"Blouse piece inclusion to be confirmed.",
-care:"Gentle wash or care according to the actual textile label.",
-description:"A Nepali textile-inspired saree concept celebrating geometric Dhaka-style patterns and heritage colours.",
-specs:"Illustrative design. Cotton composition and exact weaving origin must be confirmed before publication.",
-imageDescription:"Main photograph: traditional-inspired outfit. Detail photograph: geometric textile pattern reference. Third photograph: festive styling inspiration.",
-images:[
-"https://images.unsplash.com/photo-1597983073493-88cd35cf93e7?auto=format&fit=crop&w=1000&q=85",
-"https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&w=1000&q=85",
-"https://images.unsplash.com/photo-1617627143750-d86bc21e42bb?auto=format&fit=crop&w=1000&q=85"
-]
+ id:3,name:"Emerald Celebration Saree",type:"Saree",fabric:"Silk",
+ price:9200,old:10500,tag:"POPULAR",occasion:"Teej",
+ colour:"Green",size:"Free Size",image:"https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&w=900&q=85",
+ description:"A rich green traditional look inspired by festive dressing and heritage colours.",
+ details:["Festive colour inspiration","Suggested occasion: Teej and Dashain","Blouse piece: Confirm with seller","Care: Refer to garment label"]
 },
-
 {
-id:4,
-name:"Ivory Cotton Kurta",
-category:"Kurtas",
-fabric:"Cotton",
-colour:"Ivory",
-price:2200,
-sizes:["S","M","L","XL"],
-occasion:["Office","Everyday"],
-tag:"Everyday",
-stock:true,
-pattern:"Minimal traditional-inspired detailing.",
-blouse:"Not applicable.",
-care:"Gentle machine wash only if permitted by the actual care label.",
-description:"A simple ivory cotton kurta concept suitable for comfortable everyday and office styling.",
-specs:"Sample kurta product. Exact length, bust, shoulder and sleeve measurements to be confirmed.",
-imageDescription:"Main photograph: full outfit styling. Detail photograph: close view of the kurta fabric and neckline. Third photograph: everyday outfit inspiration.",
-images:[
-"https://images.unsplash.com/photo-1583391733956-6c78276477e4?auto=format&fit=crop&w=1000&q=85",
-"https://images.unsplash.com/photo-1583391733981-849840e6e4d5?auto=format&fit=crop&w=1000&q=85",
-"https://images.unsplash.com/photo-1585487000160-6ebcfceb0d03?auto=format&fit=crop&w=1000&q=85"
-]
+ id:4,name:"Banarasi Gold Classic",type:"Saree",fabric:"Banarasi",
+ price:12500,old:13900,tag:"SIGNATURE",occasion:"Wedding",
+ colour:"Gold",size:"Free Size",image:"https://images.unsplash.com/photo-1597983073493-88cd35cf93b0?auto=format&fit=crop&w=900&q=85",
+ description:"A classic gold-toned occasion look inspired by ornate traditional textiles.",
+ details:["Traditional occasion inspiration","Suggested occasion: Wedding","Blouse piece: Confirm with seller","Care: Specialist cleaning may be needed"]
 },
-
 {
-id:5,
-name:"Emerald Silk Saree",
-category:"Sarees",
-fabric:"Silk",
-colour:"Green",
-price:7800,
-sizes:["Free Size"],
-occasion:["Wedding","Dashain"],
-tag:"Festive",
-stock:true,
-pattern:"Elegant decorative border and rich colour-inspired design.",
-blouse:"Blouse piece availability to be confirmed.",
-care:"Professional dry cleaning recommended for delicate silk.",
-description:"A deep emerald silk saree concept for festive celebrations and evening occasions.",
-specs:"Illustrative product. Exact silk composition and dimensions must be verified.",
-imageDescription:"Main photograph: emerald-inspired traditional styling. Detail photograph: decorative fabric and border reference. Third photograph: celebration outfit inspiration.",
-images:[
-"https://images.unsplash.com/photo-1610030469668-8e9f641aaf3b?auto=format&fit=crop&w=1000&q=85",
-"https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&w=1000&q=85",
-"https://images.unsplash.com/photo-1594463750939-ebb28c3f7f75?auto=format&fit=crop&w=1000&q=85"
-]
+ id:5,name:"Blush Chiffon Saree",type:"Saree",fabric:"Chiffon",
+ price:5900,old:0,tag:"LIGHT & LOVELY",occasion:"Everyday",
+ colour:"Pink",size:"Free Size",image:"https://images.unsplash.com/photo-1617627143750-d86bc21e42bb?auto=format&fit=crop&w=900&q=85",
+ description:"A soft pink fashion inspiration for graceful everyday and semi-formal styling.",
+ details:["Soft colour inspiration","Suggested occasion: Day events","Blouse piece: Confirm with seller","Care: Gentle care recommended"]
 },
-
 {
-id:6,
-name:"Blush Kurta Co-ord Set",
-category:"Kurtas",
-fabric:"Cotton",
-colour:"Pink",
-price:3400,
-sizes:["S","M","L","XL"],
-occasion:["Office","Everyday"],
-tag:"Co-ord Set",
-stock:true,
-pattern:"Contemporary coordinated silhouette.",
-blouse:"Not applicable.",
-care:"Wash according to the actual garment care label.",
-description:"A soft blush coordinated kurta outfit concept for modern everyday dressing.",
-specs:"Sample two-piece co-ord concept. Confirm actual number of garments and measurements.",
-imageDescription:"Main photograph: coordinated outfit inspiration. Detail photograph: fabric and neckline reference. Third photograph: modern styling inspiration.",
-images:[
-"https://images.unsplash.com/photo-1583391733981-849840e6e4d5?auto=format&fit=crop&w=1000&q=85",
-"https://images.unsplash.com/photo-1583391733956-6c78276477e4?auto=format&fit=crop&w=1000&q=85",
-"https://images.unsplash.com/photo-1585487000160-6ebcfceb0d03?auto=format&fit=crop&w=1000&q=85"
-]
+ id:6,name:"Midnight Festive Saree",type:"Saree",fabric:"Silk",
+ price:7800,old:0,tag:"OCCASION",occasion:"Wedding",
+ colour:"Black",size:"Free Size",image:"https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?auto=format&fit=crop&w=900&q=85",
+ description:"A dramatic dark outfit inspiration for evening celebrations.",
+ details:["Evening styling inspiration","Suggested occasion: Parties","Blouse piece: Confirm with seller","Care: Check fabric instructions"]
 },
-
 {
-id:7,
-name:"Blue Chiffon Saree",
-category:"Sarees",
-fabric:"Chiffon",
-colour:"Blue",
-price:3900,
-sizes:["Free Size"],
-occasion:["Wedding","Teej"],
-tag:"Lightweight",
-stock:true,
-pattern:"Flowing lightweight drape with a subtle border.",
-blouse:"Blouse piece inclusion to be confirmed.",
-care:"Gentle hand wash or dry clean depending on actual fabric instructions.",
-description:"A lightweight blue chiffon saree concept for graceful movement and special occasions.",
-specs:"Illustrative product. Actual fabric composition, length and width require confirmation.",
-imageDescription:"Main photograph: flowing saree outfit inspiration. Detail photograph: chiffon texture reference. Third photograph: occasion styling inspiration.",
-images:[
-"https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&w=1000&q=85",
-"https://images.unsplash.com/photo-1617627143750-d86bc21e42bb?auto=format&fit=crop&w=1000&q=85",
-"https://images.unsplash.com/photo-1610030469668-8e9f641aaf3b?auto=format&fit=crop&w=1000&q=85"
-]
+ id:7,name:"Mustard Cotton Kurta Set",type:"Kurta",fabric:"Cotton",
+ price:3200,old:3700,tag:"EVERYDAY",occasion:"Everyday",
+ colour:"Mustard",size:"S-XXL",image:"https://images.unsplash.com/photo-1583391733956-6c78276477e1?auto=format&fit=crop&w=900&q=85",
+ description:"A comfortable-looking warm-toned ethnic outfit inspiration for daily wear.",
+ details:["Kurta set style inspiration","Suggested occasion: Everyday and office","Set contents: Confirm before purchase","Care: Follow garment label"]
 },
-
 {
-id:8,
-name:"Traditional Green Kurta",
-category:"Kurtas",
-fabric:"Cotton",
-colour:"Green",
-price:2800,
-sizes:["S","M","L","XL"],
-occasion:["Teej","Everyday"],
-tag:"Classic",
-stock:true,
-pattern:"Traditional-inspired neckline and simple detailing.",
-blouse:"Not applicable.",
-care:"Follow the actual garment care instructions.",
-description:"A green kurta concept combining traditional styling with an easy everyday silhouette.",
-specs:"Illustrative product. Confirm garment length, sleeve length and size measurements.",
-imageDescription:"Main photograph: green outfit inspiration. Detail photograph: kurta neckline and fabric reference. Third photograph: everyday traditional styling.",
-images:[
-"https://images.unsplash.com/photo-1583391733956-6c78276477e4?auto=format&fit=crop&w=1000&q=85",
-"https://images.unsplash.com/photo-1583391733981-849840e6e4d5?auto=format&fit=crop&w=1000&q=85",
-"https://images.unsplash.com/photo-1585487000160-6ebcfceb0d03?auto=format&fit=crop&w=1000&q=85"
-]
+ id:8,name:"Rose Garden Kurta",type:"Kurta",fabric:"Cotton",
+ price:2800,old:0,tag:"NEW",occasion:"Everyday",
+ colour:"Pink",size:"S-XXL",image:"https://images.unsplash.com/photo-1617627143750-d86bc21e42bb?auto=format&fit=crop&w=900&q=85",
+ description:"A delicate pink-inspired look for relaxed daytime styling.",
+ details:["Soft colour palette","Suggested occasion: Everyday","Set contents: Confirm before purchase","Care: Follow garment label"]
 },
-
 {
-id:9,
-name:"Golden Festive Saree",
-category:"Sarees",
-fabric:"Silk",
-colour:"Yellow",
-price:6900,
-sizes:["Free Size"],
-occasion:["Wedding","Dashain"],
-tag:"Festive Edit",
-stock:true,
-pattern:"Golden-toned traditional-inspired decorative detailing.",
-blouse:"Blouse piece status to be confirmed.",
-care:"Professional cleaning recommended for delicate fabric.",
-description:"A golden festive saree concept inspired by celebratory South Asian dressing.",
-specs:"Illustrative sample. Confirm actual material and blouse piece.",
-imageDescription:"Main photograph: festive saree inspiration. Detail photograph: golden textile surface reference. Third photograph: celebration styling.",
-images:[
-"https://images.unsplash.com/photo-1594463750939-ebb28c3f7f75?auto=format&fit=crop&w=1000&q=85",
-"https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&w=1000&q=85",
-"https://images.unsplash.com/photo-1617627143750-d86bc21e42bb?auto=format&fit=crop&w=1000&q=85"
-]
+ id:9,name:"Royal Blue Anarkali",type:"Kurta",fabric:"Silk",
+ price:6500,old:7200,tag:"FESTIVE",occasion:"Teej",
+ colour:"Blue",size:"S-XXL",image:"https://images.unsplash.com/photo-1597983073493-88cd35cf93b0?auto=format&fit=crop&w=900&q=85",
+ description:"A graceful blue occasion-wear inspiration with a flowing silhouette.",
+ details:["Anarkali-inspired styling","Suggested occasion: Festive events","Set contents: Confirm before purchase","Care: Check fabric label"]
 },
-
 {
-id:10,
-name:"Everyday Printed Kurta",
-category:"Kurtas",
-fabric:"Cotton",
-colour:"Blue",
-price:1900,
-sizes:["S","M","L","XL"],
-occasion:["Office","Everyday"],
-tag:"Daily Wear",
-stock:true,
-pattern:"Subtle printed textile-inspired design.",
-blouse:"Not applicable.",
-care:"Wash according to the product care label.",
-description:"A versatile printed cotton kurta concept for daily use and relaxed office outfits.",
-specs:"Illustrative sample. Exact garment measurements are not yet verified.",
-imageDescription:"Main photograph: casual kurta styling. Detail photograph: printed fabric reference. Third photograph: everyday wear inspiration.",
-images:[
-"https://images.unsplash.com/photo-1585487000160-6ebcfceb0d03?auto=format&fit=crop&w=1000&q=85",
-"https://images.unsplash.com/photo-1583391733956-6c78276477e4?auto=format&fit=crop&w=1000&q=85",
-"https://images.unsplash.com/photo-1583391733981-849840e6e4d5?auto=format&fit=crop&w=1000&q=85"
-]
+ id:10,name:"Classic Ivory Kurta",type:"Kurta",fabric:"Cotton",
+ price:2500,old:0,tag:"CLASSIC",occasion:"Everyday",
+ colour:"Ivory",size:"S-XXL",image:"https://images.unsplash.com/photo-1583391733956-6c78276477e1?auto=format&fit=crop&w=900&q=85",
+ description:"A simple ivory outfit inspiration for understated, versatile styling.",
+ details:["Minimal styling inspiration","Suggested occasion: Office and everyday","Set contents: Confirm before purchase","Care: Follow garment label"]
 },
-
 {
-id:11,
-name:"Ivory Organza Saree",
-category:"Sarees",
-fabric:"Organza",
-colour:"Ivory",
-price:5500,
-sizes:["Free Size"],
-occasion:["Wedding","Teej"],
-tag:"Elegant Edit",
-stock:true,
-pattern:"Light, delicate and minimal decorative detailing.",
-blouse:"Blouse piece inclusion to be confirmed.",
-care:"Dry clean and store away from direct sunlight.",
-description:"An ivory organza saree concept with an understated, graceful visual style.",
-specs:"Illustrative product. Actual organza composition and dimensions must be verified.",
-imageDescription:"Main photograph: ivory outfit inspiration. Detail photograph: sheer fabric reference. Third photograph: elegant occasion styling.",
-images:[
-"https://images.unsplash.com/photo-1610030469668-8e9f641aaf3b?auto=format&fit=crop&w=1000&q=85",
-"https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&w=1000&q=85",
-"https://images.unsplash.com/photo-1594463750939-ebb28c3f7f75?auto=format&fit=crop&w=1000&q=85"
-]
+ id:11,name:"Festive Maroon Kurta Set",type:"Kurta",fabric:"Silk",
+ price:4900,old:5500,tag:"POPULAR",occasion:"Dashain",
+ colour:"Maroon",size:"S-XXL",image:"https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?auto=format&fit=crop&w=900&q=85",
+ description:"A rich maroon festive outfit inspiration for family gatherings.",
+ details:["Festive colour inspiration","Suggested occasion: Dashain and Tihar","Set contents: Confirm before purchase","Care: Check garment label"]
 },
-
 {
-id:12,
-name:"Marigold Anarkali Kurta",
-category:"Kurtas",
-fabric:"Cotton",
-colour:"Yellow",
-price:4200,
-sizes:["S","M","L","XL"],
-occasion:["Teej","Dashain","Wedding"],
-tag:"Anarkali",
-stock:true,
-pattern:"Flared silhouette with traditional-inspired styling.",
-blouse:"Not applicable.",
-care:"Follow the garment care label. Wash separately if colour bleeding is possible.",
-description:"A marigold-toned Anarkali kurta concept for festive gatherings and traditional celebrations.",
-specs:"Illustrative product. Confirm whether the outfit includes matching bottoms or a dupatta.",
-imageDescription:"Main photograph: flared kurta styling inspiration. Detail photograph: neckline and textile reference. Third photograph: festive outfit inspiration.",
-images:[
-"https://images.unsplash.com/photo-1583391733981-849840e6e4d5?auto=format&fit=crop&w=1000&q=85",
-"https://images.unsplash.com/photo-1583391733956-6c78276477e4?auto=format&fit=crop&w=1000&q=85",
-"https://images.unsplash.com/photo-1585487000160-6ebcfceb0d03?auto=format&fit=crop&w=1000&q=85"
-]
+ id:12,name:"Everyday Printed Kurta",type:"Kurta",fabric:"Cotton",
+ price:2200,old:0,tag:"COMFORT",occasion:"Everyday",
+ colour:"Multi",size:"S-XXL",image:"https://images.unsplash.com/photo-1617627143750-d86bc21e42bb?auto=format&fit=crop&w=900&q=85",
+ description:"A relaxed printed outfit inspiration for easy everyday dressing.",
+ details:["Relaxed styling inspiration","Suggested occasion: Everyday","Set contents: Confirm before purchase","Care: Follow garment label"]
 }
-
 ];
 
-/* APPLICATION STATE */
+let cart = JSON.parse(localStorage.getItem("nariCart") || "[]");
+let wishlist = JSON.parse(localStorage.getItem("nariWish") || "[]");
 
-let cart=[];
-let wishlist=[];
-let currentProduct=null;
-let currentCategory="All";
-let selectedSize="Free Size";
-let selectedImage=0;
-
-const rates={
-NPR:1,
-INR:.625,
-USD:.0075
-};
-
-function money(value){
-const currency=document.getElementById("currency").value;
-const symbols={NPR:"NPR ",INR:"₹",USD:"$"};
-return symbols[currency]+
-(value*rates[currency]).toLocaleString("en-IN",{
-maximumFractionDigits:2
-});
+function money(value){return "NPR "+Number(value).toLocaleString("en-IN")}
+function toast(message){
+ const el=document.getElementById("toast");
+ el.textContent=message;el.classList.add("show");
+ setTimeout(()=>el.classList.remove("show"),2300);
 }
-
-/* NAVIGATION */
-
-function showPage(id){
-document.querySelectorAll(".page").forEach(page=>{
-page.classList.remove("active");
-});
-document.getElementById(id).classList.add("active");
-document.getElementById("mobileNav").classList.remove("active");
-
-if(id==="cart")renderCart();
-if(id==="checkout")renderCheckout();
-if(id==="wishlist")renderWishlist();
-
-window.scrollTo({top:0,behavior:"smooth"});
+function saveData(){
+ localStorage.setItem("nariCart",JSON.stringify(cart));
+ localStorage.setItem("nariWish",JSON.stringify(wishlist));
+ updateCounts();
 }
-
-function toggleMenu(){
-document.getElementById("mobileNav").classList.toggle("active");
+function updateCounts(){
+ document.getElementById("cartCount").textContent=cart.reduce((n,x)=>n+x.qty,0);
+ document.getElementById("wishCount").textContent=wishlist.length;
 }
-
-/* PRODUCT CARD */
-
-function productCard(p){
-return `
-<article class="product-card">
-<div class="product-image">
-<img src="${p.images[0]}" alt="${p.name} - ${p.imageDescription}" loading="lazy">
-<span class="product-tag">${p.tag}</span>
-<button class="wishlist" onclick="toggleWishlist(${p.id})">
-${wishlist.includes(p.id)?"♥":"♡"}
-</button>
-</div>
-<div class="product-info">
-<p>${p.category} · ${p.fabric} · ${p.colour}</p>
-<h3>${p.name}</h3>
-<div class="price">${money(p.price)}</div>
-<div class="product-buttons">
-<button class="btn outline" onclick="viewProduct(${p.id})">Details</button>
-<button class="btn" onclick="quickAdd(${p.id})">Add to Bag</button>
-</div>
-</div>
-</article>
-`;
+function renderProducts(list){
+ const grid=document.getElementById("productGrid");
+ if(!grid)return;
+ let category=document.getElementById("categoryFilter").value;
+ let fabric=document.getElementById("fabricFilter").value;
+ let sort=document.getElementById("sortFilter").value;
+ let search=document.getElementById("searchInput").value.toLowerCase();
+ let items=(list||products).filter(p=>
+  (category==="All"||p.type===category||(category==="Occasion"&&p.occasion!=="Everyday")||(category==="Everyday"&&p.occasion==="Everyday"))&&
+  (fabric==="All"||p.fabric===fabric)&&
+  (p.name.toLowerCase().includes(search)||p.fabric.toLowerCase().includes(search)||p.colour.toLowerCase().includes(search))
+ );
+ if(sort==="low")items.sort((a,b)=>a.price-b.price);
+ if(sort==="high")items.sort((a,b)=>b.price-a.price);
+ grid.innerHTML=items.length?items.map(p=>`
+  <article class="product-card">
+   <div class="product-image">
+    <img src="${p.image}" alt="${p.name}" loading="lazy">
+    <span class="product-tag">${p.tag}</span>
+    <button class="wish ${wishlist.includes(p.id)?"active":""}" onclick="toggleWish(${p.id})" aria-label="Add to wishlist">${wishlist.includes(p.id)?"♥":"♡"}</button>
+   </div>
+   <div class="product-info">
+    <div class="product-type">${p.type} · ${p.fabric}</div>
+    <h3>${p.name}</h3>
+    <p>${p.colour} · ${p.occasion}</p>
+    <div class="price">${money(p.price)} ${p.old?`<span class="old-price">${money(p.old)}</span>`:""}</div>
+    <div class="card-actions">
+     <button onclick="addToCart(${p.id})">Add to Bag</button>
+     <button onclick="openProduct(${p.id})">View Details</button>
+    </div>
+   </div>
+  </article>`).join(""):`<div class="empty-state">No products found. Try another search.</div>`;
 }
-
-/* HOME PRODUCTS */
-
-function renderHome(){
-document.getElementById("trending").innerHTML=
-products.slice(0,4).map(productCard).join("");
-
-document.getElementById("featured").innerHTML=
-products.slice(4,8).map(productCard).join("");
+function filterCategory(category){
+ document.getElementById("categoryFilter").value=category;
+ renderProducts();showPage("home");
+ setTimeout(()=>document.getElementById("products").scrollIntoView({behavior:"smooth"}),50);
 }
-
-/* CATEGORY */
-
-function openCategory(category){
-currentCategory=category;
-document.getElementById("categoryTitle").textContent=
-category==="All"?"All Collections":category+" Collection";
-resetFilters();
-showPage("category");
+function addToCart(id){
+ let item=cart.find(x=>x.id===id);
+ if(item)item.qty++;
+ else cart.push({id,qty:1});
+ saveData();toast("Added to your shopping bag");
 }
-
-function applyFilters(){
-
-const min=Number(document.getElementById("minPrice").value)||0;
-const max=Number(document.getElementById("maxPrice").value)||Infinity;
-const fabric=[...document.querySelectorAll(".fabricFilter:checked")].map(x=>x.value);
-const colour=document.getElementById("colourFilter").value;
-const size=document.getElementById("sizeFilter").value;
-const stock=document.getElementById("stockFilter").checked;
-
-let result=products.filter(p=>{
-
-const categoryMatch=
-currentCategory==="All"||
-p.category===currentCategory||
-p.occasion.includes(currentCategory)||
-(currentCategory==="New Arrivals"&&p.id>=9);
-
-return categoryMatch&&
-p.price>=min&&p.price<=max&&
-(!fabric.length||fabric.includes(p.fabric))&&
-(!colour||p.colour===colour)&&
-(!size||p.sizes.includes(size))&&
-(!stock||p.stock);
-
-});
-
-const sort=document.getElementById("sort").value;
-
-if(sort==="low")result.sort((a,b)=>a.price-b.price);
-if(sort==="high")result.sort((a,b)=>b.price-a.price);
-
-document.getElementById("catalogue").innerHTML=
-result.length?result.map(productCard).join(""):
-"<p>No matching products found.</p>";
-
-document.getElementById("resultCount").textContent=
-result.length+" products found";
-
+function toggleWish(id){
+ wishlist=wishlist.includes(id)?wishlist.filter(x=>x!==id):[...wishlist,id];
+ saveData();renderProducts();
+ toast(wishlist.includes(id)?"Added to wishlist":"Removed from wishlist");
 }
-
-function resetFilters(){
-
-document.getElementById("minPrice").value="";
-document.getElementById("maxPrice").value="";
-document.getElementById("colourFilter").value="";
-document.getElementById("sizeFilter").value="";
-document.getElementById("stockFilter").checked=false;
-
-document.querySelectorAll(".fabricFilter").forEach(x=>{
-x.checked=false;
-});
-
-applyFilters();
-
+function showWishlist(){
+ if(!wishlist.length){toast("Your wishlist is empty");return}
+ document.getElementById("categoryFilter").value="All";
+ renderProducts(products.filter(p=>wishlist.includes(p.id)));
+ document.getElementById("products").scrollIntoView({behavior:"smooth"});
 }
-
-/* PRODUCT GALLERY */
-
-function viewProduct(id){
-
-currentProduct=products.find(p=>p.id===id);
-selectedImage=0;
-selectedSize=currentProduct.sizes[0];
-
-document.getElementById("detailName").textContent=currentProduct.name;
-document.getElementById("detailCategory").textContent=currentProduct.category;
-document.getElementById("detailPrice").textContent=money(currentProduct.price);
-document.getElementById("detailDescription").textContent=currentProduct.description;
-document.getElementById("detailSpecs").textContent=currentProduct.specs;
-document.getElementById("detailFabric").textContent=currentProduct.fabric+". "+currentProduct.description;
-document.getElementById("detailPattern").textContent=currentProduct.pattern;
-document.getElementById("detailBlouse").textContent=currentProduct.blouse;
-document.getElementById("detailCare").textContent=currentProduct.care;
-document.getElementById("photoDescription").textContent=currentProduct.imageDescription;
-
-document.getElementById("quantity").value=1;
-document.getElementById("stitching").value=0;
-
-document.getElementById("detailColours").innerHTML=`
-<button class="selected">${currentProduct.colour}</button>
-`;
-
-document.getElementById("detailSizes").innerHTML=
-currentProduct.sizes.map(size=>`
-<button class="${size===selectedSize?"selected":""}"
-onclick="selectSize(this,'${size}')">${size}</button>
-`).join("");
-
-renderProductGallery();
-
-showPage("product");
-
+function openCart(){
+ document.getElementById("cartOverlay").classList.add("show");
+ renderCart();
 }
-
-function renderProductGallery(){
-
-const p=currentProduct;
-
-document.getElementById("mainProductImage").src=
-p.images[selectedImage];
-
-document.getElementById("mainProductImage").alt=
-p.name+" - Image "+(selectedImage+1);
-
-document.getElementById("productThumbnails").innerHTML=
-p.images.map((image,index)=>`
-<img
-src="${image}"
-alt="${p.name} photograph ${index+1}"
-class="${index===selectedImage?"selected":""}"
-onclick="selectImage(${index})">
-`).join("");
-
-}
-
-function selectImage(index){
-selectedImage=index;
-renderProductGallery();
-}
-
-document.getElementById("mainProductImage").addEventListener("click",function(){
-if(currentProduct){
-window.open(currentProduct.images[selectedImage],"_blank","noopener");
-}
-});
-
-function selectSize(button,size){
-selectedSize=size;
-document.querySelectorAll("#detailSizes button").forEach(x=>{
-x.classList.remove("selected");
-});
-button.classList.add("selected");
-}
-
-/* WISHLIST */
-
-function toggleWishlist(id){
-if(wishlist.includes(id)){
-wishlist=wishlist.filter(x=>x!==id);
-}else{
-wishlist.push(id);
-}
-renderAll();
-}
-
-function addWishlist(){
-if(currentProduct&&!wishlist.includes(currentProduct.id)){
-wishlist.push(currentProduct.id);
-}
-alert("Product added to wishlist.");
-renderAll();
-}
-
-function renderWishlist(){
-const result=products.filter(p=>wishlist.includes(p.id));
-document.getElementById("wishlistProducts").innerHTML=
-result.length?result.map(productCard).join(""):
-"<p>Your wishlist is empty.</p>";
-}
-
-/* CART */
-
-function addToCart(p,quantity,size,stitching){
-
-const key=p.id+"-"+size+"-"+stitching;
-const existing=cart.find(item=>item.key===key);
-
-if(existing){
-existing.quantity+=quantity;
-}else{
-cart.push({
-key,
-id:p.id,
-name:p.name,
-image:p.images[0],
-price:p.price,
-quantity,
-size,
-stitching
-});
-}
-
-updateCartCount();
-}
-
-function quickAdd(id){
-const p=products.find(x=>x.id===id);
-addToCart(p,1,p.sizes[0],0);
-alert("Added to shopping bag.");
-}
-
-function addCurrentProduct(){
-if(!currentProduct)return;
-
-const quantity=Math.max(1,Math.min(10,
-Number(document.getElementById("quantity").value)||1));
-
-const stitching=Number(document.getElementById("stitching").value);
-
-addToCart(currentProduct,quantity,selectedSize,stitching);
-showPage("cart");
-}
-
-function updateCartCount(){
-document.getElementById("cartCount").textContent=
-cart.reduce((sum,item)=>sum+item.quantity,0);
-}
-
-function subtotal(){
-return cart.reduce((sum,item)=>
-sum+(item.price+item.stitching)*item.quantity,0);
-}
-
+function closeCart(){document.getElementById("cartOverlay").classList.remove("show")}
 function renderCart(){
-
-const area=document.getElementById("cartItems");
-
-if(!cart.length){
-area.innerHTML=`
-<div class="content-box">
-<h2>Your shopping bag is empty.</h2>
-<button class="btn" onclick="showPage('home')">Explore Products</button>
-</div>`;
-}else{
-
-area.innerHTML=cart.map(item=>`
-<div class="cart-item">
-<img src="${item.image}" alt="${item.name}">
-<div>
-<h3>${item.name}</h3>
-<p>Size: ${item.size}</p>
-<p>${money(item.price+item.stitching)}</p>
-<div class="quantity">
-<button onclick="changeQuantity('${item.key}',-1)">−</button>
-<span>${item.quantity}</span>
-<button onclick="changeQuantity('${item.key}',1)">+</button>
-<button onclick="removeItem('${item.key}')">Remove</button>
-</div>
-</div>
-<strong>${money((item.price+item.stitching)*item.quantity)}</strong>
-</div>
-`).join("");
-
+ let box=document.getElementById("cartItems");
+ if(!cart.length){box.innerHTML="<p>Your bag is empty. Explore our collection to find something lovely.</p>";}
+ else{
+ box.innerHTML=cart.map(item=>{
+  let p=products.find(x=>x.id===item.id);
+  return `<div class="cart-item">
+   <img src="${p.image}" alt="${p.name}">
+   <div><h4>${p.name}</h4><small>${money(p.price)}</small>
+   <div class="quantity">
+    <button onclick="changeQty(${p.id},-1)">−</button><span>${item.qty}</span>
+    <button onclick="changeQty(${p.id},1)">+</button>
+   </div></div>
+   <button class="close-btn" onclick="removeCart(${p.id})">×</button>
+  </div>`;
+ }).join("");
+ }
+ let total=cart.reduce((sum,item)=>sum+products.find(p=>p.id===item.id).price*item.qty,0);
+ document.getElementById("cartTotal").textContent=money(total);
 }
-
-document.getElementById("subtotal").textContent=money(subtotal());
-document.getElementById("total").textContent=money(subtotal());
-
+function changeQty(id,amount){
+ let item=cart.find(x=>x.id===id);if(!item)return;
+ item.qty+=amount;if(item.qty<=0)cart=cart.filter(x=>x.id!==id);
+ saveData();renderCart();
 }
-
-function changeQuantity(key,change){
-const item=cart.find(x=>x.key===key);
-if(!item)return;
-item.quantity+=change;
-if(item.quantity<=0){
-cart=cart.filter(x=>x.key!==key);
+function removeCart(id){cart=cart.filter(x=>x.id!==id);saveData();renderCart()}
+function openProduct(id){
+ let p=products.find(x=>x.id===id);
+ document.getElementById("productDetail").innerHTML=`
+ <div class="product-detail">
+  <div class="detail-image"><img src="${p.image}" alt="${p.name}"></div>
+  <div class="detail-copy">
+   <div class="eyebrow">${p.type} · ${p.fabric}</div>
+   <h2>${p.name}</h2>
+   <div class="detail-price">${money(p.price)}</div>
+   <p>${p.description}</p>
+   <div class="detail-options">
+    <label>SIZE / FIT</label>
+    <select id="detailSize"><option>${p.size}</option><option>Contact us to confirm size</option></select>
+   </div>
+   <div class="detail-options">
+    <label>COLOUR</label><p>${p.colour}</p>
+   </div>
+   <ul>${p.details.map(x=>`<li>${x}</li>`).join("")}</ul>
+   <p><strong>Important:</strong> These are illustrative product examples. Confirm actual fabric, measurements, blouse inclusion and stock with the shop before purchasing.</p>
+   <button class="btn full" onclick="addToCart(${p.id});closeProduct()">Add to Shopping Bag</button>
+  </div>
+ </div>`;
+ document.getElementById("productModal").classList.add("show");
 }
-updateCartCount();
-renderCart();
+function closeProduct(){document.getElementById("productModal").classList.remove("show")}
+function checkout(){
+ if(!cart.length){toast("Your shopping bag is empty");return}
+ closeCart();document.getElementById("checkoutModal").classList.add("show");
 }
-
-function removeItem(key){
-cart=cart.filter(x=>x.key!==key);
-updateCartCount();
-renderCart();
-}
-
-/* CHECKOUT */
-
-function goCheckout(){
-if(!cart.length){
-alert("Your shopping bag is empty.");
-return;
-}
-showPage("checkout");
-}
-
-function renderCheckout(){
-document.getElementById("checkoutItems").innerHTML=
-cart.map(item=>`
-<div class="summary-row">
-<span>${item.name} × ${item.quantity}</span>
-<strong>${money((item.price+item.stitching)*item.quantity)}</strong>
-</div>
-`).join("");
-
-document.getElementById("checkoutTotal").textContent=
-"Total: "+money(subtotal());
-}
-
+function closeCheckout(){document.getElementById("checkoutModal").classList.remove("show")}
 function placeOrder(event){
-event.preventDefault();
-alert("Demo checkout only. No payment or real order has been submitted. Connect a secure backend and payment provider before accepting orders.");
+ event.preventDefault();
+ toast("Demo order submitted. No real payment was taken.");
+ cart=[];saveData();closeCheckout();renderCart();
 }
-
-/* NEWSLETTER */
-
 function subscribe(event){
-event.preventDefault();
-alert("Thank you for your interest! Connect an email service to receive subscriptions.");
-event.target.reset();
+ event.preventDefault();
+ toast("Thank you for subscribing! Connect a newsletter service to save emails.");
+ event.target.reset();
 }
-
-/* TRACKING */
-
-function trackOrder(event){
-event.preventDefault();
-document.getElementById("trackingResult").innerHTML=
-"<p style='margin-top:15px'>Order tracking requires a connected order management system.</p>";
+function toggleMenu(){document.getElementById("navLinks").classList.toggle("open")}
+function showPage(page){
+ document.getElementById("homePage").classList.toggle("hidden",page!=="home");
+ let info=document.getElementById("infoPage");
+ if(page==="home"){info.classList.remove("active");return}
+ info.classList.add("active");
+ const pages={
+  about:["About Nari Aangan","<p>Nari Aangan is a celebration of traditional clothing and contemporary confidence. Our concept brings together the beauty of sarees, kurtas and South Asian-inspired fashion.</p><img class='info-image' src='https://images.unsplash.com/photo-1583391733956-6c78276477e1?auto=format&fit=crop&w=1200&q=85' alt='Traditional clothing inspiration'><p>We aim to make clothing discovery warm, welcoming and personal. Our shop is based in Butwal, Nepal.</p>"],
+  size:["Size Guide","<p>Use this as a starting point only. Always compare with the actual garment measurements before ordering.</p><img class='info-image' src='https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?auto=format&fit=crop&w=1200&q=85' alt='Clothing style'><p>Ask the shop for bust, waist, hip, shoulder and garment-length measurements in inches or centimetres. Saree sizing and blouse sizing may differ.</p>"],
+  shipping:["Shipping Information","<p>Shipping charges, delivery areas, dispatch times and international delivery availability must be confirmed by Nari Aangan before launch.</p><img class='info-image' src='https://images.unsplash.com/photo-1617627143750-d86bc21e42bb?auto=format&fit=crop&w=1200&q=85' alt='Fashion collection'><p>Contact the shop with your delivery location for an accurate estimate.</p>"],
+  returns:["Returns & Exchange","<p>Please publish a clear return and exchange policy before accepting real orders. Specify eligible items, time limits, condition requirements and who pays return shipping.</p><img class='info-image' src='https://images.unsplash.com/photo-1597983073493-88cd35cf93b0?auto=format&fit=crop&w=1200&q=85' alt='Ethnic clothing'><p>For assistance, contact the shop directly.</p>"],
+  tracking:["Track Your Order","<p>Order tracking requires a real order-management system and courier integration.</p><img class='info-image' src='https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?auto=format&fit=crop&w=1200&q=85' alt='Clothing detail'><p>For this demonstration website, please contact the shop for order updates.</p>"]
+ };
+ let data=pages[page]||pages.about;
+ document.getElementById("infoContent").innerHTML=`<h1>${data[0]}</h1>${data[1]}`;
+ info.scrollIntoView({behavior:"smooth"});
+ document.getElementById("navLinks").classList.remove("open");
 }
-
-/* UPDATE */
-
-function renderAll(){
-renderHome();
-renderWishlist();
-updateCartCount();
-
-if(document.getElementById("category").classList.contains("active")){
-applyFilters();
-}
-}
-
-/* START */
-
-renderAll();
-
+document.getElementById("year").textContent=new Date().getFullYear();
+updateCounts();
+renderProducts();
 </script>
-
 </body>
 </html>
