@@ -1,0 +1,3720 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Nari Aangan | Heritage, Worn Today</title>
+
+<meta name="description" content="Discover elegant Nepali and Indian sarees, kurtas, Dhaka fashion and traditional women's wear at Nari Aangan, Butwal, Nepal.">
+
+<meta name="keywords" content="Nari Aangan, saree Butwal, kurta Nepal, Dhaka saree, Nepali women's fashion, traditional wear Nepal">
+
+<meta name="theme-color" content="#8E1B2E">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Mukta:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+/* =====================================================
+   NARI AANGAN
+   SITEMAP AND DESIGN SYSTEM
+   Single-page storefront with simulated page navigation.
+   ===================================================== */
+
+/* 01. ROOT VARIABLES */
+
+:root {
+  --crimson: #8E1B2E;
+  --marigold: #E0A526;
+  --ivory: #FAF6EE;
+  --green: #1F4D3A;
+  --charcoal: #2B2B2B;
+  --white: #FFFFFF;
+  --muted: #77716A;
+  --border: #E8DED0;
+  --soft: #F0E8DC;
+
+  --heading: 'Cormorant Garamond', serif;
+  --body: 'Mukta', sans-serif;
+
+  --container: 1240px;
+  --shadow: 0 8px 30px rgba(43,43,43,.07);
+  --transition: .3s ease;
+}
+
+/* 02. RESET */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--ivory);
+  color: var(--charcoal);
+  font-family: var(--body);
+  line-height: 1.65;
+  overflow-x: hidden;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+img {
+  width: 100%;
+  display: block;
+  object-fit: cover;
+}
+
+ul {
+  list-style: none;
+}
+
+.container {
+  width: min(92%, var(--container));
+  margin: auto;
+}
+
+.section {
+  padding: 85px 0;
+}
+
+.section-heading {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.section-heading h2 {
+  font-family: var(--heading);
+  font-size: clamp(35px, 5vw, 54px);
+  font-weight: 500;
+  line-height: 1.1;
+}
+
+.section-heading p {
+  color: var(--muted);
+  margin-top: 10px;
+}
+
+.eyebrow {
+  color: var(--crimson);
+  font-size: 12px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.btn {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  padding: 13px 27px;
+  border: 1px solid var(--crimson);
+  background: var(--crimson);
+  color: white;
+  font-weight: 500;
+  transition: var(--transition);
+}
+
+.btn:hover {
+  background: var(--green);
+  border-color: var(--green);
+}
+
+.btn-outline {
+  background: transparent;
+  color: var(--crimson);
+}
+
+.btn-outline:hover {
+  color: white;
+}
+
+.hidden {
+  display: none !important;
+}
+
+/* 03. DECORATIVE DHAAKA BORDER */
+
+.dhaka-border {
+  height: 8px;
+  background:
+    repeating-linear-gradient(
+      135deg,
+      var(--crimson) 0px,
+      var(--crimson) 4px,
+      var(--marigold) 4px,
+      var(--marigold) 8px,
+      var(--green) 8px,
+      var(--green) 12px
+    );
+}
+
+/* 04. TOP ANNOUNCEMENT */
+
+.announcement {
+  background: var(--green);
+  color: white;
+  text-align: center;
+  padding: 8px 12px;
+  font-size: 12px;
+  letter-spacing: 1px;
+}
+
+/* 05. HEADER */
+
+header {
+  background: var(--ivory);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 2px 12px rgba(0,0,0,.04);
+}
+
+.header-main {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 82px;
+  gap: 20px;
+}
+
+.logo {
+  font-family: var(--heading);
+  color: var(--crimson);
+  font-size: 37px;
+  font-weight: 700;
+  line-height: 1;
+  white-space: nowrap;
+}
+
+.logo small {
+  display: block;
+  font-family: var(--body);
+  font-size: 9px;
+  letter-spacing: 4px;
+  text-align: center;
+  color: var(--green);
+  margin-top: 6px;
+}
+
+.desktop-nav {
+  display: flex;
+  gap: 24px;
+  align-items: center;
+  font-size: 14px;
+}
+
+.desktop-nav a:hover {
+  color: var(--crimson);
+}
+
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.icon-btn {
+  border: 0;
+  background: transparent;
+  font-size: 21px;
+  color: var(--charcoal);
+  position: relative;
+}
+
+.cart-count {
+  position: absolute;
+  top: -8px;
+  right: -9px;
+  background: var(--crimson);
+  color: white;
+  border-radius: 50%;
+  font-size: 10px;
+  width: 17px;
+  height: 17px;
+  display: grid;
+  place-items: center;
+}
+
+.language-select,
+.currency-select {
+  border: 1px solid var(--border);
+  background: transparent;
+  padding: 5px;
+  color: var(--charcoal);
+  font-size: 12px;
+}
+
+.mobile-menu-btn {
+  display: none;
+}
+
+/* 06. MOBILE NAV */
+
+.mobile-nav {
+  display: none;
+  background: var(--ivory);
+  border-top: 1px solid var(--border);
+  padding: 15px 5%;
+}
+
+.mobile-nav.active {
+  display: grid;
+  gap: 13px;
+}
+
+/* 07. HERO */
+
+.hero {
+  min-height: 600px;
+  position: relative;
+  background:
+    linear-gradient(
+      90deg,
+      rgba(28,20,19,.73),
+      rgba(28,20,19,.22),
+      transparent
+    ),
+    url('https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&w=2000&q=85')
+    center 35% / cover no-repeat;
+  display: flex;
+  align-items: center;
+  color: white;
+}
+
+.hero-content {
+  max-width: 590px;
+  padding: 75px 0;
+}
+
+.hero .eyebrow {
+  color: var(--marigold);
+}
+
+.hero h1 {
+  font-family: var(--heading);
+  font-size: clamp(55px, 8vw, 91px);
+  font-weight: 500;
+  line-height: .98;
+  margin-bottom: 24px;
+}
+
+.hero p {
+  max-width: 430px;
+  font-size: 17px;
+  margin-bottom: 30px;
+}
+
+.hero .btn {
+  background: var(--marigold);
+  color: var(--charcoal);
+  border-color: var(--marigold);
+}
+
+/* 08. CATEGORY CARDS */
+
+.category-grid {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 24px;
+}
+
+.category-card {
+  position: relative;
+  height: 410px;
+  overflow: hidden;
+  cursor: pointer;
+}
+
+.category-card img {
+  height: 100%;
+  transition: transform .6s ease;
+}
+
+.category-card:hover img {
+  transform: scale(1.07);
+}
+
+.category-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(transparent 35%,rgba(0,0,0,.68));
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 30px;
+  color: white;
+}
+
+.category-overlay h3 {
+  font-family: var(--heading);
+  font-size: 38px;
+  font-weight: 500;
+}
+
+/* 09. OCCASIONS */
+
+.occasion-section {
+  background: #F0E8DC;
+}
+
+.occasion-grid {
+  display: grid;
+  grid-template-columns: repeat(6,1fr);
+  gap: 15px;
+}
+
+.occasion-card {
+  text-align: center;
+  cursor: pointer;
+}
+
+.occasion-card img {
+  height: 180px;
+  border-radius: 50% 50% 0 0;
+  margin-bottom: 12px;
+}
+
+.occasion-card h3 {
+  font-family: var(--heading);
+  font-size: 22px;
+}
+
+/* 10. TRENDING PRODUCTS */
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(4,1fr);
+  gap: 24px;
+}
+
+.product-card {
+  background: transparent;
+  position: relative;
+  min-width: 0;
+}
+
+.product-image {
+  position: relative;
+  overflow: hidden;
+  background: var(--soft);
+  aspect-ratio: 3/4;
+}
+
+.product-image img {
+  height: 100%;
+  transition: transform .5s ease;
+}
+
+.product-card:hover .product-image img {
+  transform: scale(1.045);
+}
+
+.product-tag {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  background: var(--green);
+  color: white;
+  font-size: 10px;
+  padding: 5px 10px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.wishlist-btn {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  border: 0;
+  background: white;
+  border-radius: 50%;
+  width: 34px;
+  height: 34px;
+  font-size: 18px;
+}
+
+.wishlist-btn.active {
+  color: var(--crimson);
+}
+
+.product-info {
+  padding: 13px 0;
+}
+
+.product-info h3 {
+  font-family: var(--heading);
+  font-size: 23px;
+  font-weight: 600;
+}
+
+.product-category {
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.product-price {
+  color: var(--crimson);
+  font-weight: 600;
+  margin: 6px 0;
+}
+
+.product-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.product-actions button {
+  flex: 1;
+  font-size: 12px;
+  padding: 9px 5px;
+}
+
+/* 11. CRAFT STORY */
+
+.craft-section {
+  background: var(--green);
+  color: white;
+}
+
+.craft-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 65px;
+}
+
+.craft-image {
+  height: 520px;
+}
+
+.craft-image img {
+  height: 100%;
+}
+
+.craft-copy h2 {
+  font-family: var(--heading);
+  font-size: clamp(40px,5vw,60px);
+  line-height: 1.05;
+  margin-bottom: 25px;
+  font-weight: 500;
+}
+
+.craft-copy p {
+  color: #E7E5DC;
+  margin-bottom: 20px;
+}
+
+/* 12. CUSTOMER GALLERY */
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(4,1fr);
+  gap: 12px;
+}
+
+.gallery-grid img {
+  height: 290px;
+}
+
+/* No fabricated testimonials.
+   Replace the gallery with consented buyer photographs
+   and verified customer submissions. */
+
+/* 13. NEWSLETTER */
+
+.newsletter {
+  background: #F0E8DC;
+  padding: 65px 0;
+  text-align: center;
+}
+
+.newsletter h2 {
+  font-family: var(--heading);
+  font-size: 43px;
+}
+
+.newsletter-form {
+  display: flex;
+  max-width: 480px;
+  margin: 25px auto 0;
+}
+
+.newsletter-form input {
+  flex: 1;
+  min-width: 0;
+  border: 1px solid var(--border);
+  padding: 13px;
+  background: white;
+}
+
+/* 14. FOOTER */
+
+footer {
+  background: var(--charcoal);
+  color: white;
+  padding-top: 65px;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1fr 1fr;
+  gap: 40px;
+  padding-bottom: 45px;
+}
+
+.footer-brand {
+  font-family: var(--heading);
+  color: var(--marigold);
+  font-size: 38px;
+}
+
+.footer-column h3 {
+  font-family: var(--heading);
+  font-size: 23px;
+  margin-bottom: 17px;
+}
+
+.footer-column li {
+  color: #D0C8BE;
+  margin-bottom: 10px;
+  font-size: 13px;
+}
+
+.footer-bottom {
+  border-top: 1px solid #484848;
+  padding: 20px 0;
+  font-size: 12px;
+  color: #CCC;
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+/* 15. GENERAL PAGE LAYOUT */
+
+.page {
+  display: none;
+  min-height: 60vh;
+  padding: 55px 0 90px;
+}
+
+.page.active {
+  display: block;
+}
+
+.page-title {
+  font-family: var(--heading);
+  font-size: 50px;
+  margin-bottom: 12px;
+}
+
+.breadcrumb {
+  color: var(--muted);
+  font-size: 12px;
+  margin-bottom: 35px;
+}
+
+/* 16. CATEGORY PAGE */
+
+.category-layout {
+  display: grid;
+  grid-template-columns: 240px 1fr;
+  gap: 35px;
+}
+
+.filters {
+  background: white;
+  padding: 23px;
+  border: 1px solid var(--border);
+  align-self: start;
+}
+
+.filter-group {
+  border-bottom: 1px solid var(--border);
+  padding: 15px 0;
+}
+
+.filter-group h4 {
+  margin-bottom: 10px;
+}
+
+.filter-group label {
+  display: block;
+  font-size: 13px;
+  margin-bottom: 7px;
+}
+
+.filter-group input {
+  margin-right: 7px;
+}
+
+.filter-group select,
+.filter-group input[type=number] {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid var(--border);
+}
+
+.catalogue-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 22px;
+}
+
+.catalogue-top select {
+  padding: 9px;
+  border: 1px solid var(--border);
+  background: white;
+}
+
+/* 17. PRODUCT PAGE */
+
+.product-detail-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 55px;
+}
+
+.product-detail-image {
+  position: relative;
+}
+
+.product-detail-image img {
+  aspect-ratio: 4/5;
+}
+
+.product-detail-copy h1 {
+  font-family: var(--heading);
+  font-size: 49px;
+  line-height: 1.1;
+}
+
+.detail-price {
+  color: var(--crimson);
+  font-size: 25px;
+  font-weight: 600;
+  margin: 20px 0;
+}
+
+.detail-description {
+  color: var(--muted);
+  margin-bottom: 22px;
+}
+
+.detail-label {
+  display: block;
+  font-weight: 600;
+  margin: 19px 0 8px;
+}
+
+.size-options,
+.colour-options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+}
+
+.size-options button,
+.colour-options button {
+  padding: 9px 17px;
+  background: white;
+  border: 1px solid var(--border);
+}
+
+.size-options button.selected,
+.colour-options button.selected {
+  background: var(--green);
+  color: white;
+}
+
+.detail-select,
+.detail-input {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid var(--border);
+  background: white;
+}
+
+.detail-buttons {
+  display: flex;
+  gap: 10px;
+  margin-top: 25px;
+}
+
+.detail-buttons button {
+  flex: 1;
+}
+
+.detail-accordion {
+  border-top: 1px solid var(--border);
+  padding: 15px 0;
+  margin-top: 20px;
+}
+
+.detail-accordion summary {
+  cursor: pointer;
+  font-weight: 600;
+}
+
+/* 18. CART */
+
+.cart-layout {
+  display: grid;
+  grid-template-columns: 1.6fr 1fr;
+  gap: 35px;
+}
+
+.cart-item {
+  display: grid;
+  grid-template-columns: 110px 1fr auto;
+  gap: 18px;
+  align-items: center;
+  padding: 17px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.cart-item img {
+  height: 130px;
+}
+
+.cart-item h3 {
+  font-family: var(--heading);
+  font-size: 23px;
+}
+
+.quantity-control {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  margin-top: 9px;
+}
+
+.quantity-control button {
+  border: 1px solid var(--border);
+  background: white;
+  padding: 3px 10px;
+}
+
+.cart-summary {
+  background: white;
+  padding: 27px;
+  border: 1px solid var(--border);
+  align-self: start;
+}
+
+.summary-line {
+  display: flex;
+  justify-content: space-between;
+  padding: 11px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+/* 19. CHECKOUT */
+
+.checkout-layout {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr;
+  gap: 35px;
+}
+
+.checkout-form {
+  background: white;
+  padding: 28px;
+  border: 1px solid var(--border);
+}
+
+.form-group {
+  margin-bottom: 18px;
+}
+
+.form-group label {
+  display: block;
+  font-size: 13px;
+  margin-bottom: 6px;
+  font-weight: 600;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid var(--border);
+  background: #FFFEFC;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+}
+
+.payment-option {
+  padding: 13px;
+  border: 1px solid var(--border);
+  margin-bottom: 10px;
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  cursor: pointer;
+}
+
+.payment-option input {
+  width: auto;
+}
+
+.checkout-note {
+  font-size: 12px;
+  color: var(--muted);
+  margin-top: 10px;
+}
+
+/* 20. OTHER PAGES */
+
+.content-card {
+  background: white;
+  padding: 30px;
+  border: 1px solid var(--border);
+  margin-bottom: 20px;
+}
+
+.content-card h2 {
+  font-family: var(--heading);
+  font-size: 30px;
+  margin-bottom: 12px;
+}
+
+.size-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  margin-top: 20px;
+}
+
+.size-table th,
+.size-table td {
+  border: 1px solid var(--border);
+  padding: 12px;
+  text-align: left;
+}
+
+/* 21. WHATSAPP */
+
+.chat-link {
+  position: fixed;
+  bottom: 24px;
+  right: 22px;
+  z-index: 900;
+  background: var(--green);
+  color: white;
+  border-radius: 50px;
+  padding: 13px 19px;
+  box-shadow: var(--shadow);
+  font-size: 13px;
+}
+
+/* 22. RESPONSIVE DESIGN */
+
+@media(max-width:1000px) {
+
+  .desktop-nav {
+    gap: 12px;
+  }
+
+  .product-grid {
+    grid-template-columns: repeat(3,1fr);
+  }
+
+  .occasion-grid {
+    grid-template-columns: repeat(3,1fr);
+  }
+
+  .footer-grid {
+    grid-template-columns: repeat(2,1fr);
+  }
+
+}
+
+@media(max-width:760px) {
+
+  .section {
+    padding: 55px 0;
+  }
+
+  .desktop-nav {
+    display: none;
+  }
+
+  .mobile-menu-btn {
+    display: block;
+    font-size: 24px;
+    border: 0;
+    background: transparent;
+  }
+
+  .header-main {
+    min-height: 70px;
+  }
+
+  .logo {
+    font-size: 30px;
+  }
+
+  .header-actions {
+    gap: 10px;
+  }
+
+  .hero {
+    min-height: 530px;
+    background-position: 62% center;
+  }
+
+  .hero-content {
+    padding: 60px 0;
+  }
+
+  .hero h1 {
+    font-size: 58px;
+  }
+
+  .category-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+  }
+
+  .category-card {
+    height: 270px;
+  }
+
+  .category-overlay {
+    padding: 15px;
+  }
+
+  .category-overlay h3 {
+    font-size: 27px;
+  }
+
+  .occasion-grid {
+    grid-template-columns: repeat(3,1fr);
+    gap: 10px;
+  }
+
+  .occasion-card img {
+    height: 130px;
+  }
+
+  .product-grid {
+    grid-template-columns: repeat(2,minmax(0,1fr));
+    gap: 16px 12px;
+  }
+
+  .product-info h3 {
+    font-size: 20px;
+  }
+
+  .product-actions {
+    flex-direction: column;
+  }
+
+  .craft-grid {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .craft-image {
+    height: 350px;
+  }
+
+  .gallery-grid {
+    grid-template-columns: repeat(2,1fr);
+  }
+
+  .gallery-grid img {
+    height: 210px;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+  }
+
+  .category-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .filters {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+  }
+
+  .product-detail-grid {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+
+  .product-detail-copy h1 {
+    font-size: 39px;
+  }
+
+  .cart-layout,
+  .checkout-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .cart-item {
+    grid-template-columns: 85px 1fr;
+  }
+
+  .cart-item > strong {
+    grid-column: 2;
+  }
+
+  .newsletter-form {
+    width: 95%;
+  }
+
+}
+
+@media(max-width:420px) {
+
+  .header-actions {
+    gap: 8px;
+  }
+
+  .currency-select {
+    max-width: 65px;
+  }
+
+  .occasion-card img {
+    height: 105px;
+  }
+
+  .occasion-card h3 {
+    font-size: 17px;
+  }
+
+  .product-actions button {
+    padding: 8px 3px;
+  }
+
+  .filters {
+    grid-template-columns: 1fr;
+  }
+
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- ===================================================
+     ANNOUNCEMENT
+=================================================== -->
+
+<div class="announcement">
+  A celebration of heritage, elegance and everyday beauty.
+  &nbsp; | &nbsp; Butwal, Nepal
+</div>
+
+<header>
+
+  <div class="container header-main">
+
+    <button class="mobile-menu-btn" onclick="toggleMenu()">
+      ☰
+    </button>
+
+    <a href="#" class="logo" onclick="showPage('home')">
+      Nari Aangan
+      <small>HERITAGE · WORN TODAY</small>
+    </a>
+
+    <nav class="desktop-nav">
+      <a href="#" onclick="showPage('home')">Home</a>
+      <a href="#" onclick="openCategory('Sarees')">Sarees</a>
+      <a href="#" onclick="openCategory('Kurtas')">Kurtas</a>
+      <a href="#" onclick="openCategory('Dhaka')">Dhaka</a>
+      <a href="#" onclick="openCategory('Wedding')">Wedding Edit</a>
+      <a href="#" onclick="showPage('about')">Our Story</a>
+    </nav>
+
+    <div class="header-actions">
+
+      <select class="currency-select" id="currency"
+        onchange="changeCurrency()">
+        <option value="NPR">NPR</option>
+        <option value="INR">INR</option>
+        <option value="USD">USD</option>
+      </select>
+
+      <select class="language-select" id="language"
+        onchange="changeLanguage()">
+        <option value="en">EN</option>
+        <option value="ne">नेपाली</option>
+      </select>
+
+      <button class="icon-btn" onclick="showPage('wishlist')"
+        aria-label="Wishlist">♡</button>
+
+      <button class="icon-btn" onclick="showPage('cart')"
+        aria-label="Shopping cart">
+        ♧
+        <span class="cart-count" id="cartCount">0</span>
+      </button>
+
+    </div>
+
+  </div>
+
+  <nav class="mobile-nav" id="mobileNav">
+    <a href="#" onclick="showPage('home')">Home</a>
+    <a href="#" onclick="openCategory('Sarees')">Sarees</a>
+    <a href="#" onclick="openCategory('Kurtas')">Kurtas</a>
+    <a href="#" onclick="openCategory('Dhaka')">Dhaka Collection</a>
+    <a href="#" onclick="openCategory('Wedding')">Wedding Collection</a>
+    <a href="#" onclick="showPage('about')">Our Story</a>
+    <a href="#" onclick="showPage('contact')">Contact</a>
+  </nav>
+
+</header>
+
+<div class="dhaka-border"></div>
+
+<!-- ===================================================
+     HOME PAGE
+=================================================== -->
+
+<main>
+
+<section id="home" class="page active"
+  style="padding:0">
+
+  <!-- 1. SEASONAL HERO -->
+
+  <section class="hero">
+
+    <div class="container">
+
+      <div class="hero-content">
+
+        <div class="eyebrow">
+          The Festive Collection
+        </div>
+
+        <h1>
+          Heritage,<br>
+          Worn Today.
+        </h1>
+
+        <p>
+          Discover timeless sarees, beautiful kurtas and
+          thoughtfully chosen pieces that celebrate the
+          richness of South Asian style.
+        </p>
+
+        <a href="#" class="btn"
+          onclick="openCategory('All')">
+          Shop Collection →
+        </a>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- 2. SHOP BY CATEGORY -->
+
+  <section class="section">
+
+    <div class="container">
+
+      <div class="section-heading">
+
+        <div class="eyebrow">Discover Your Style</div>
+
+        <h2>Shop by Category</h2>
+
+        <p>Pieces for every expression of elegance.</p>
+
+      </div>
+
+      <div class="category-grid">
+
+        <div class="category-card"
+          onclick="openCategory('Sarees')">
+
+          <img
+            src="https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&w=900&q=80"
+            alt="Traditional saree collection">
+
+          <div class="category-overlay">
+            <h3>Sarees</h3>
+            <span>Explore collection →</span>
+          </div>
+
+        </div>
+
+        <div class="category-card"
+          onclick="openCategory('Kurtas')">
+
+          <img
+            src="https://images.unsplash.com/photo-1583391733956-6c78276477e4?auto=format&fit=crop&w=900&q=80"
+            alt="Traditional kurta collection">
+
+          <div class="category-overlay">
+            <h3>Kurtas</h3>
+            <span>Explore collection →</span>
+          </div>
+
+        </div>
+
+        <div class="category-card"
+          onclick="openCategory('Dhaka')">
+
+          <img
+            src="https://images.unsplash.com/photo-1597983073493-88cd35cf93e7?auto=format&fit=crop&w=900&q=80"
+            alt="Traditional textile inspired fashion">
+
+          <div class="category-overlay">
+            <h3>Dhaka Edit</h3>
+            <span>Explore collection →</span>
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- 3. SHOP BY OCCASION -->
+
+  <section class="section occasion-section">
+
+    <div class="container">
+
+      <div class="section-heading">
+
+        <div class="eyebrow">Made for Your Moments</div>
+
+        <h2>Shop by Occasion</h2>
+
+      </div>
+
+      <div class="occasion-grid">
+
+        <div class="occasion-card"
+          onclick="openCategory('Wedding')">
+
+          <img
+            src="https://images.unsplash.com/photo-1594463750939-ebb28c3f7f75?auto=format&fit=crop&w=500&q=80"
+            alt="Wedding fashion inspiration">
+
+          <h3>Wedding</h3>
+
+        </div>
+
+        <div class="occasion-card"
+          onclick="openCategory('Teej')">
+
+          <img
+            src="https://images.unsplash.com/photo-1610030469668-8e9f641aaf3b?auto=format&fit=crop&w=500&q=80"
+            alt="Festive fashion inspiration">
+
+          <h3>Teej</h3>
+
+        </div>
+
+        <div class="occasion-card"
+          onclick="openCategory('Dashain')">
+
+          <img
+            src="https://images.unsplash.com/photo-1617627143750-d86bc21e42bb?auto=format&fit=crop&w=500&q=80"
+            alt="Traditional festive outfit">
+
+          <h3>Dashain</h3>
+
+        </div>
+
+        <div class="occasion-card"
+          onclick="openCategory('Office')">
+
+          <img
+            src="https://images.unsplash.com/photo-1585487000160-6ebcfceb0d03?auto=format&fit=crop&w=500&q=80"
+            alt="Office wear inspiration">
+
+          <h3>Office</h3>
+
+        </div>
+
+        <div class="occasion-card"
+          onclick="openCategory('Everyday')">
+
+          <img
+            src="https://images.unsplash.com/photo-1583391733981-849840e6e4d5?auto=format&fit=crop&w=500&q=80"
+            alt="Everyday fashion">
+
+          <h3>Everyday</h3>
+
+        </div>
+
+        <div class="occasion-card"
+          onclick="openCategory('New Arrivals')">
+
+          <img
+            src="https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&w=500&q=80"
+            alt="New fashion collection">
+
+          <h3>New Arrivals</h3>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- 4. TRENDING NOW -->
+
+  <section class="section">
+
+    <div class="container">
+
+      <div class="section-heading">
+
+        <div class="eyebrow">The Current Mood</div>
+
+        <h2>Trending Now</h2>
+
+        <p>Thoughtful silhouettes and timeless details.</p>
+
+      </div>
+
+      <div class="product-grid" id="trendingProducts"></div>
+
+    </div>
+
+  </section>
+
+  <!-- 5. CRAFT STORY -->
+
+  <section class="section craft-section">
+
+    <div class="container craft-grid">
+
+      <div class="craft-image">
+
+        <img
+          src="https://images.unsplash.com/photo-1605000797499-95a51c5269ae?auto=format&fit=crop&w=900&q=80"
+          alt="Textile and fabric inspiration">
+
+      </div>
+
+      <div class="craft-copy">
+
+        <div class="eyebrow" style="color:var(--marigold)">
+          The Beauty of Craft
+        </div>
+
+        <h2>
+          Tradition in Every Thread.
+        </h2>
+
+        <p>
+          From the distinctive geometry of Dhaka textiles
+          to the graceful drape of a Banarasi-inspired saree,
+          traditional clothing carries a visual language
+          that crosses generations.
+        </p>
+
+        <p>
+          Nari Aangan celebrates the colours, textures and
+          silhouettes of South Asian fashion through a
+          contemporary lens.
+        </p>
+
+        <a href="#" onclick="showPage('about')"
+          class="btn"
+          style="background:var(--marigold);
+          border-color:var(--marigold);
+          color:var(--charcoal)">
+          Discover Our Story →
+        </a>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- 6. BESTSELLERS -->
+
+  <section class="section">
+
+    <div class="container">
+
+      <div class="section-heading">
+
+        <div class="eyebrow">Loved Styles</div>
+
+        <h2>Explore Our Selection</h2>
+
+        <p>Sample catalogue items. Not verified sales rankings.</p>
+
+      </div>
+
+      <div class="product-grid" id="bestProducts"></div>
+
+    </div>
+
+  </section>
+
+  <!-- 7. CUSTOMER PHOTOS -->
+
+  <section class="section">
+
+    <div class="container">
+
+      <div class="section-heading">
+
+        <div class="eyebrow">Style in Real Life</div>
+
+        <h2>Our Community</h2>
+
+        <p>
+          Customer photographs will appear here after
+          permission and verification.
+        </p>
+
+      </div>
+
+      <div class="content-card"
+        style="text-align:center">
+
+        <h2>Share Your Nari Aangan Look</h2>
+
+        <p>
+          We welcome genuine customer photographs.
+          This section is reserved for approved submissions.
+        </p>
+
+        <a href="#" onclick="showPage('contact')"
+          class="btn btn-outline"
+          style="margin-top:18px">
+          Contact Our Team
+        </a>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- 8. SOCIAL FEED -->
+
+  <section class="section" style="padding-top:0">
+
+    <div class="container">
+
+      <div class="section-heading">
+
+        <div class="eyebrow">Follow Our Journey</div>
+
+        <h2>Find Us on Social Media</h2>
+
+        <p>
+          Explore Nari Aangan on Instagram and TikTok.
+        </p>
+
+      </div>
+
+      <div class="gallery-grid">
+
+        <img
+          src="https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&w=500&q=75"
+          alt="Fashion inspiration">
+
+        <img
+          src="https://images.unsplash.com/photo-1583391733956-6c78276477e4?auto=format&fit=crop&w=500&q=75"
+          alt="Traditional fashion inspiration">
+
+        <img
+          src="https://images.unsplash.com/photo-1597983073493-88cd35cf93e7?auto=format&fit=crop&w=500&q=75"
+          alt="Textile fashion inspiration">
+
+        <img
+          src="https://images.unsplash.com/photo-1617627143750-d86bc21e42bb?auto=format&fit=crop&w=500&q=75"
+          alt="Ethnic wear inspiration">
+
+      </div>
+
+      <div style="text-align:center;margin-top:25px">
+
+        <a href="https://www.instagram.com/"
+          target="_blank"
+          rel="noopener"
+          class="btn btn-outline">
+          Instagram →
+        </a>
+
+        <a href="https://www.tiktok.com/"
+          target="_blank"
+          rel="noopener"
+          class="btn btn-outline">
+          TikTok →
+        </a>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- NEWSLETTER -->
+
+  <section class="newsletter">
+
+    <div class="container">
+
+      <div class="eyebrow">Letters from Nari Aangan</div>
+
+      <h2>A Little Beauty in Your Inbox.</h2>
+
+      <p>
+        Be the first to discover new collections and seasonal edits.
+      </p>
+
+      <form class="newsletter-form"
+        onsubmit="subscribe(event)">
+
+        <input type="email"
+          id="newsletterEmail"
+          placeholder="Your email address"
+          required>
+
+        <button class="btn" type="submit">
+          Subscribe
+        </button>
+
+      </form>
+
+    </div>
+
+  </section>
+
+</section>
+
+<!-- ===================================================
+     CATEGORY PAGE
+=================================================== -->
+
+<section id="category" class="page">
+
+  <div class="container">
+
+    <div class="breadcrumb">
+      Home / Collections
+    </div>
+
+    <h1 class="page-title" id="categoryTitle">
+      Our Collections
+    </h1>
+
+    <p id="categoryDescription">
+      Discover pieces for every occasion.
+    </p>
+
+    <div class="category-layout"
+      style="margin-top:35px">
+
+      <aside class="filters">
+
+        <h3>Refine Your Search</h3>
+
+        <div class="filter-group">
+
+          <h4>Price (NPR)</h4>
+
+          <input type="number"
+            id="minPrice"
+            placeholder="Minimum"
+            min="0">
+
+          <br><br>
+
+          <input type="number"
+            id="maxPrice"
+            placeholder="Maximum"
+            min="0">
+
+        </div>
+
+        <div class="filter-group">
+
+          <h4>Category</h4>
+
+          <label>
+            <input type="checkbox"
+              class="categoryFilter"
+              value="Sarees">
+            Sarees
+          </label>
+
+          <label>
+            <input type="checkbox"
+              class="categoryFilter"
+              value="Kurtas">
+            Kurtas
+          </label>
+
+          <label>
+            <input type="checkbox"
+              class="categoryFilter"
+              value="Dhaka">
+            Dhaka
+          </label>
+
+        </div>
+
+        <div class="filter-group">
+
+          <h4>Fabric</h4>
+
+          <label>
+            <input type="checkbox"
+              class="fabricFilter"
+              value="Silk">
+            Silk
+          </label>
+
+          <label>
+            <input type="checkbox"
+              class="fabricFilter"
+              value="Cotton">
+            Cotton
+          </label>
+
+          <label>
+            <input type="checkbox"
+              class="fabricFilter"
+              value="Chiffon">
+            Chiffon
+          </label>
+
+          <label>
+            <input type="checkbox"
+              class="fabricFilter"
+              value="Organza">
+            Organza
+          </label>
+
+        </div>
+
+        <div class="filter-group">
+
+          <h4>Colour</h4>
+
+          <select id="colourFilter">
+
+            <option value="">All Colours</option>
+            <option value="Red">Red</option>
+            <option value="Green">Green</option>
+            <option value="Pink">Pink</option>
+            <option value="Blue">Blue</option>
+            <option value="Ivory">Ivory</option>
+
+          </select>
+
+        </div>
+
+        <div class="filter-group">
+
+          <h4>Size</h4>
+
+          <select id="sizeFilter">
+
+            <option value="">All Sizes</option>
+            <option value="S">S</option>
+            <option value="M">M</option>
+            <option value="L">L</option>
+            <option value="XL">XL</option>
+            <option value="Free Size">Free Size</option>
+
+          </select>
+
+        </div>
+
+        <div class="filter-group">
+
+          <h4>Availability</h4>
+
+          <label>
+            <input type="checkbox"
+              id="availableFilter">
+            In stock only
+          </label>
+
+        </div>
+
+        <button class="btn"
+          style="width:100%;margin-top:15px"
+          onclick="applyFilters()">
+          Apply Filters
+        </button>
+
+        <button class="btn btn-outline"
+          style="width:100%;margin-top:8px"
+          onclick="resetFilters()">
+          Clear Filters
+        </button>
+
+      </aside>
+
+      <div>
+
+        <div class="catalogue-top">
+
+          <span id="resultCount">Products</span>
+
+          <select id="sortProducts"
+            onchange="applyFilters()">
+
+            <option value="default">Recommended</option>
+            <option value="low">Price: Low to High</option>
+            <option value="high">Price: High to Low</option>
+            <option value="new">Newest</option>
+
+          </select>
+
+        </div>
+
+        <div class="product-grid"
+          id="catalogueProducts">
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- ===================================================
+     PRODUCT DETAIL PAGE
+=================================================== -->
+
+<section id="product" class="page">
+
+  <div class="container">
+
+    <div class="breadcrumb">
+      Home / Collections / Product
+    </div>
+
+    <div class="product-detail-grid">
+
+      <div class="product-detail-image">
+
+        <img id="detailImage"
+          src=""
+          alt="Product image">
+
+      </div>
+
+      <div class="product-detail-copy">
+
+        <div class="eyebrow"
+          id="detailCategory">
+          Collection
+        </div>
+
+        <h1 id="detailName">
+          Product Name
+        </h1>
+
+        <div class="detail-price"
+          id="detailPrice">
+          NPR 0
+        </div>
+
+        <p class="detail-description"
+          id="detailDescription">
+        </p>
+
+        <span class="detail-label">Colour</span>
+
+        <div class="colour-options"
+          id="detailColours">
+
+          <button class="selected">Default</button>
+
+        </div>
+
+        <span class="detail-label">
+          Select Size
+        </span>
+
+        <div class="size-options"
+          id="detailSizes">
+
+          <button class="selected">Free Size</button>
+
+        </div>
+
+        <span class="detail-label">
+          Quantity
+        </span>
+
+        <input type="number"
+          id="detailQuantity"
+          class="detail-input"
+          min="1"
+          max="10"
+          value="1">
+
+        <span class="detail-label">
+          Blouse Stitching / Custom Fit
+        </span>
+
+        <select id="stitching"
+          class="detail-select">
+
+          <option value="0">
+            No additional stitching
+          </option>
+
+          <option value="1500">
+            Request blouse stitching (sample NPR 1,500)
+          </option>
+
+          <option value="2000">
+            Request custom fitting (sample NPR 2,000)
+          </option>
+
+        </select>
+
+        <p class="checkout-note">
+          Stitching prices and availability must be confirmed
+          with the store before ordering.
+        </p>
+
+        <div class="detail-buttons">
+
+          <button class="btn"
+            onclick="addCurrentProduct()">
+            Add to Bag
+          </button>
+
+          <button class="btn btn-outline"
+            onclick="addCurrentWishlist()">
+            ♡ Wishlist
+          </button>
+
+        </div>
+
+        <details class="detail-accordion">
+
+          <summary>Fabric & Product Details</summary>
+
+          <p id="detailFabric"></p>
+
+        </details>
+
+        <details class="detail-accordion">
+
+          <summary>Care Instructions</summary>
+
+          <p>
+            Follow the individual garment care label.
+            Delicate fabrics may require professional cleaning.
+          </p>
+
+        </details>
+
+        <details class="detail-accordion">
+
+          <summary>Blouse Piece Information</summary>
+
+          <p id="detailBlouse"></p>
+
+        </details>
+
+        <details class="detail-accordion">
+
+          <summary>Delivery Information</summary>
+
+          <p>
+            Delivery timing depends on destination, stock
+            availability and courier service. Confirm the
+            estimated delivery date at checkout.
+          </p>
+
+        </details>
+
+        <details class="detail-accordion">
+
+          <summary>Size Guide</summary>
+
+          <p>
+            Measurements are displayed in inches and centimetres.
+            See the full size guide for garment measurements.
+          </p>
+
+          <a href="#" onclick="showPage('sizeguide')">
+            View Size Guide →
+          </a>
+
+        </details>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- ===================================================
+     CART PAGE
+=================================================== -->
+
+<section id="cart" class="page">
+
+  <div class="container">
+
+    <div class="breadcrumb">
+      Home / Shopping Bag
+    </div>
+
+    <h1 class="page-title">Your Shopping Bag</h1>
+
+    <div class="cart-layout">
+
+      <div id="cartItems"></div>
+
+      <div class="cart-summary">
+
+        <h2 style="font-family:var(--heading)">
+          Order Summary
+        </h2>
+
+        <div class="summary-line">
+          <span>Subtotal</span>
+          <strong id="cartSubtotal">NPR 0</strong>
+        </div>
+
+        <div class="summary-line">
+          <span>Shipping</span>
+          <strong id="cartShipping">Calculated at checkout</strong>
+        </div>
+
+        <div class="summary-line">
+          <span>Total</span>
+          <strong id="cartTotal">NPR 0</strong>
+        </div>
+
+        <p class="checkout-note">
+          Shipping fees and applicable charges are confirmed
+          before payment.
+        </p>
+
+        <button class="btn"
+          style="width:100%;margin-top:22px"
+          onclick="goCheckout()">
+          Proceed to Checkout →
+        </button>
+
+        <button class="btn btn-outline"
+          style="width:100%;margin-top:10px"
+          onclick="showPage('home')">
+          Continue Shopping
+        </button>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- ===================================================
+     CHECKOUT PAGE
+=================================================== -->
+
+<section id="checkout" class="page">
+
+  <div class="container">
+
+    <div class="breadcrumb">
+      Home / Cart / Checkout
+    </div>
+
+    <h1 class="page-title">Checkout</h1>
+
+    <div class="checkout-layout">
+
+      <form class="checkout-form"
+        id="checkoutForm"
+        onsubmit="placeOrder(event)">
+
+        <h2 style="font-family:var(--heading);
+        margin-bottom:22px">
+          Delivery Information
+        </h2>
+
+        <div class="form-group">
+
+          <label>Full Name *</label>
+
+          <input type="text"
+            id="customerName"
+            required
+            placeholder="Enter your full name">
+
+        </div>
+
+        <div class="form-row">
+
+          <div class="form-group">
+
+            <label>Email Address *</label>
+
+            <input type="email"
+              id="customerEmail"
+              required
+              placeholder="Email">
+
+          </div>
+
+          <div class="form-group">
+
+            <label>Phone Number *</label>
+
+            <input type="tel"
+              id="customerPhone"
+              required
+              placeholder="+977">
+
+          </div>
+
+        </div>
+
+        <div class="form-group">
+
+          <label>Country *</label>
+
+          <select id="customerCountry">
+
+            <option value="Nepal">Nepal</option>
+            <option value="India">India</option>
+            <option value="Other">Other</option>
+
+          </select>
+
+        </div>
+
+        <div class="form-group">
+
+          <label>Province / State</label>
+
+          <input type="text"
+            id="customerProvince"
+            placeholder="Province or state">
+
+        </div>
+
+        <div class="form-group">
+
+          <label>City *</label>
+
+          <input type="text"
+            id="customerCity"
+            required
+            placeholder="e.g. Butwal">
+
+        </div>
+
+        <div class="form-group">
+
+          <label>Full Delivery Address *</label>
+
+          <textarea
+            id="customerAddress"
+            rows="3"
+            required
+            placeholder="House number, street and landmark">
+          </textarea>
+
+        </div>
+
+        <div class="form-group">
+
+          <label>Postal Code</label>
+
+          <input type="text"
+            id="postalCode"
+            placeholder="Postal code">
+
+        </div>
+
+        <h2 style="font-family:var(--heading);
+        margin:25px 0 15px">
+          Payment Method
+        </h2>
+
+        <label class="payment-option">
+          <input type="radio"
+            name="payment"
+            value="eSewa"
+            required>
+          eSewa
+        </label>
+
+        <label class="payment-option">
+          <input type="radio"
+            name="payment"
+            value="Khalti">
+          Khalti
+        </label>
+
+        <label class="payment-option">
+          <input type="radio"
+            name="payment"
+            value="Fonepay">
+          Fonepay
+        </label>
+
+        <label class="payment-option">
+          <input type="radio"
+            name="payment"
+            value="Card">
+          Debit / Credit Card
+        </label>
+
+        <label class="payment-option">
+          <input type="radio"
+            name="payment"
+            value="COD">
+          Cash on Delivery (eligible areas only)
+        </label>
+
+        <p class="checkout-note">
+          Payment gateways are demonstration options.
+          Live transactions require merchant accounts,
+          gateway integration and server-side verification.
+        </p>
+
+        <button class="btn"
+          type="submit"
+          style="width:100%;margin-top:25px">
+          Place Order
+        </button>
+
+      </form>
+
+      <div class="cart-summary">
+
+        <h2 style="font-family:var(--heading)">
+          Your Order
+        </h2>
+
+        <div id="checkoutItems"></div>
+
+        <div class="summary-line">
+          <span>Subtotal</span>
+          <strong id="checkoutSubtotal">NPR 0</strong>
+        </div>
+
+        <div class="summary-line">
+          <span>Shipping</span>
+          <strong>To be confirmed</strong>
+        </div>
+
+        <div class="summary-line">
+          <span>Total</span>
+          <strong id="checkoutTotal">NPR 0</strong>
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- ===================================================
+     WISHLIST PAGE
+=================================================== -->
+
+<section id="wishlist" class="page">
+
+  <div class="container">
+
+    <h1 class="page-title">Your Wishlist</h1>
+
+    <div class="product-grid"
+      id="wishlistProducts">
+    </div>
+
+  </div>
+
+</section>
+
+<!-- ===================================================
+     ABOUT PAGE
+=================================================== -->
+
+<section id="about" class="page">
+
+  <div class="container">
+
+    <div class="breadcrumb">Home / Our Story</div>
+
+    <div class="craft-grid">
+
+      <div>
+
+        <div class="eyebrow">Welcome to Nari Aangan</div>
+
+        <h1 class="page-title">
+          Heritage,<br>Worn Today.
+        </h1>
+
+        <p>
+          Nari Aangan is a women's fashion store concept
+          based in Butwal, Nepal, celebrating traditional
+          and contemporary South Asian clothing.
+        </p>
+
+        <br>
+
+        <p>
+          Our collection brings together sarees, kurtas,
+          Dhaka-inspired styles and versatile pieces for
+          weddings, festivals, work and everyday life.
+        </p>
+
+        <br>
+
+        <p>
+          We believe traditional clothing can feel both
+          meaningful and modern.
+        </p>
+
+      </div>
+
+      <img
+        src="https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&w=900&q=80"
+        alt="Traditional clothing inspiration">
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- ===================================================
+     SIZE GUIDE
+=================================================== -->
+
+<section id="sizeguide" class="page">
+
+  <div class="container">
+
+    <h1 class="page-title">Size Guide</h1>
+
+    <p>
+      The following is a general sample measurement guide.
+      Confirm actual garment measurements before purchase.
+    </p>
+
+    <div style="overflow-x:auto">
+
+      <table class="size-table">
+
+        <thead>
+
+          <tr>
+            <th>Size</th>
+            <th>Bust (in)</th>
+            <th>Bust (cm)</th>
+            <th>Waist (in)</th>
+            <th>Waist (cm)</th>
+          </tr>
+
+        </thead>
+
+        <tbody>
+
+          <tr>
+            <td>S</td>
+            <td>34</td>
+            <td>86.4</td>
+            <td>28</td>
+            <td>71.1</td>
+          </tr>
+
+          <tr>
+            <td>M</td>
+            <td>36</td>
+            <td>91.4</td>
+            <td>30</td>
+            <td>76.2</td>
+          </tr>
+
+          <tr>
+            <td>L</td>
+            <td>38</td>
+            <td>96.5</td>
+            <td>32</td>
+            <td>81.3</td>
+          </tr>
+
+          <tr>
+            <td>XL</td>
+            <td>40</td>
+            <td>101.6</td>
+            <td>34</td>
+            <td>86.4</td>
+          </tr>
+
+        </tbody>
+
+      </table>
+
+    </div>
+
+    <div class="content-card"
+      style="margin-top:25px">
+
+      <h2>How to Measure</h2>
+
+      <p>
+        Bust: Measure around the fullest part of the bust.
+      </p>
+
+      <p>
+        Waist: Measure around the natural waistline.
+      </p>
+
+      <p>
+        Hips: Measure around the fullest part of the hips.
+      </p>
+
+      <p>
+        Garment fit varies by design and fabric.
+      </p>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- ===================================================
+     CONTACT PAGE
+=================================================== -->
+
+<section id="contact" class="page">
+
+  <div class="container">
+
+    <h1 class="page-title">Get in Touch</h1>
+
+    <p>
+      We would love to help you find your next favourite outfit.
+    </p>
+
+    <div class="content-card"
+      style="margin-top:30px">
+
+      <h2>Nari Aangan</h2>
+
+      <p>Location: Butwal, Lumbini Province, Nepal</p>
+
+      <p>Email: [Add official store email]</p>
+
+      <p>Phone: [Add official store phone]</p>
+
+      <p>WhatsApp: [Add WhatsApp business number]</p>
+
+      <p>Viber: [Add Viber business number]</p>
+
+      <p>
+        Business hours: [Add confirmed store opening hours]
+      </p>
+
+    </div>
+
+    <div class="content-card">
+
+      <h2>Send an Enquiry</h2>
+
+      <form onsubmit="contactSubmit(event)">
+
+        <div class="form-group">
+          <label>Name</label>
+          <input type="text" required>
+        </div>
+
+        <div class="form-group">
+          <label>Email</label>
+          <input type="email" required>
+        </div>
+
+        <div class="form-group">
+          <label>Message</label>
+          <textarea rows="5" required></textarea>
+        </div>
+
+        <button class="btn">
+          Submit Enquiry
+        </button>
+
+      </form>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- ===================================================
+     RETURNS PAGE
+=================================================== -->
+
+<section id="returns" class="page">
+
+  <div class="container">
+
+    <h1 class="page-title">
+      Returns & Exchange
+    </h1>
+
+    <div class="content-card">
+
+      <h2>Our Policy</h2>
+
+      <p>
+        The following is a policy template and must be
+        approved by the store before publication.
+      </p>
+
+      <h2>Eligibility</h2>
+
+      <p>
+        Define the return period, condition requirements,
+        proof-of-purchase requirements and exclusions.
+      </p>
+
+      <h2>Exchange</h2>
+
+      <p>
+        Exchanges should be subject to product availability
+        and the confirmed store policy.
+      </p>
+
+      <h2>Refunds</h2>
+
+      <p>
+        Publish the refund processing method and expected
+        timeframe after confirming the applicable terms.
+      </p>
+
+      <h2>Custom Orders</h2>
+
+      <p>
+        Clearly disclose the policy for stitched, altered
+        and custom-fit garments before payment.
+      </p>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- ===================================================
+     ORDER TRACKING
+=================================================== -->
+
+<section id="tracking" class="page">
+
+  <div class="container">
+
+    <h1 class="page-title">Track Your Order</h1>
+
+    <div class="content-card"
+      style="max-width:600px">
+
+      <form onsubmit="trackOrder(event)">
+
+        <div class="form-group">
+
+          <label>Order Number</label>
+
+          <input type="text"
+            id="trackingNumber"
+            placeholder="Enter your order number"
+            required>
+
+        </div>
+
+        <div class="form-group">
+
+          <label>Email Address</label>
+
+          <input type="email"
+            id="trackingEmail"
+            placeholder="Your order email"
+            required>
+
+        </div>
+
+        <button class="btn">
+          Track Order
+        </button>
+
+      </form>
+
+      <div id="trackingResult"
+        style="margin-top:20px">
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+</main>
+
+<!-- ===================================================
+     FOOTER
+=================================================== -->
+
+<footer>
+
+  <div class="container">
+
+    <div class="footer-grid">
+
+      <div>
+
+        <div class="footer-brand">
+          Nari Aangan
+        </div>
+
+        <p style="color:#D0C8BE;
+        font-size:13px;margin-top:15px">
+
+          Heritage, worn today.
+
+          A celebration of traditional and contemporary
+          women's fashion.
+
+        </p>
+
+      </div>
+
+      <div class="footer-column">
+
+        <h3>Collections</h3>
+
+        <ul>
+
+          <li><a href="#" onclick="openCategory('Sarees')">
+            Sarees</a></li>
+
+          <li><a href="#" onclick="openCategory('Kurtas')">
+            Kurtas</a></li>
+
+          <li><a href="#" onclick="openCategory('Dhaka')">
+            Dhaka</a></li>
+
+          <li><a href="#" onclick="openCategory('Wedding')">
+            Wedding Edit</a></li>
+
+        </ul>
+
+      </div>
+
+      <div class="footer-column">
+
+        <h3>Customer Care</h3>
+
+        <ul>
+
+          <li><a href="#" onclick="showPage('contact')">
+            Contact Us</a></li>
+
+          <li><a href="#" onclick="showPage('sizeguide')">
+            Size Guide</a></li>
+
+          <li><a href="#" onclick="showPage('tracking')">
+            Track Order</a></li>
+
+          <li><a href="#" onclick="showPage('returns')">
+            Returns & Exchange</a></li>
+
+        </ul>
+
+      </div>
+
+      <div class="footer-column">
+
+        <h3>Discover</h3>
+
+        <ul>
+
+          <li><a href="#" onclick="showPage('about')">
+            Our Story</a></li>
+
+          <li><a href="https://www.instagram.com/">
+            Instagram</a></li>
+
+          <li><a href="https://www.tiktok.com/">
+            TikTok</a></li>
+
+          <li><a href="#" onclick="showPage('wishlist')">
+            Wishlist</a></li>
+
+        </ul>
+
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+
+      <span>
+        © 2026 Nari Aangan. All rights reserved.
+      </span>
+
+      <span>
+        Made with love in Nepal.
+      </span>
+
+    </div>
+
+  </div>
+
+</footer>
+
+<a class="chat-link"
+  href="https://wa.me/"
+  target="_blank"
+  rel="noopener">
+  ☏ WhatsApp
+</a>
+
+<script>
+
+/* =====================================================
+   NARI AANGAN JAVASCRIPT
+   Product data, navigation, cart and checkout.
+===================================================== */
+
+/* 01. PRODUCT DATABASE
+
+   All entries below are illustrative placeholders.
+   Replace with actual inventory, images and prices.
+*/
+
+const products = [
+
+  {
+    id: 1,
+    name: "Crimson Banarasi Saree",
+    category: "Sarees",
+    fabric: "Silk",
+    colour: "Red",
+    price: 8500,
+    sizes: ["Free Size"],
+    occasion: ["Wedding"],
+    tag: "Wedding Edit",
+    stock: true,
+    blouse: "Blouse piece included: placeholder, confirm actual item.",
+    description: "A sample rich crimson saree concept with traditional-inspired detailing.",
+    image: "https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&w=900&q=80"
+  },
+
+  {
+    id: 2,
+    name: "Rose Pastel Organza",
+    category: "Sarees",
+    fabric: "Organza",
+    colour: "Pink",
+    price: 6200,
+    sizes: ["Free Size"],
+    occasion: ["Wedding", "Teej"],
+    tag: "Pastel Edit",
+    stock: true,
+    blouse: "Blouse piece status to be confirmed.",
+    description: "A light pastel-inspired saree for special occasions.",
+    image: "https://images.unsplash.com/photo-1617627143750-d86bc21e42bb?auto=format&fit=crop&w=900&q=80"
+  },
+
+  {
+    id: 3,
+    name: "Classic Dhaka Saree",
+    category: "Dhaka",
+    fabric: "Cotton",
+    colour: "Green",
+    price: 4800,
+    sizes: ["Free Size"],
+    occasion: ["Teej", "Dashain"],
+    tag: "Nepali Inspired",
+    stock: true,
+    blouse: "Blouse piece status to be confirmed.",
+    description: "A sample collection concept inspired by the geometry of Dhaka textiles.",
+    image: "https://images.unsplash.com/photo-1597983073493-88cd35cf93e7?auto=format&fit=crop&w=900&q=80"
+  },
+
+  {
+    id: 4,
+    name: "Ivory Cotton Kurta",
+    category: "Kurtas",
+    fabric: "Cotton",
+    colour: "Ivory",
+    price: 2200,
+    sizes: ["S","M","L","XL"],
+    occasion: ["Office","Everyday"],
+    tag: "Everyday",
+    stock: true,
+    blouse: "Not applicable.",
+    description: "A simple sample cotton kurta for comfortable daily styling.",
+    image: "https://images.unsplash.com/photo-1583391733956-6c78276477e4?auto=format&fit=crop&w=900&q=80"
+  },
+
+  {
+    id: 5,
+    name: "Emerald Silk Saree",
+    category: "Sarees",
+    fabric: "Silk",
+    colour: "Green",
+    price: 7800,
+    sizes: ["Free Size"],
+    occasion: ["Wedding","Dashain"],
+    tag: "Festive",
+    stock: true,
+    blouse: "Blouse piece status to be confirmed.",
+    description: "An illustrative emerald-toned silk saree selection.",
+    image: "https://images.unsplash.com/photo-1610030469668-8e9f641aaf3b?auto=format&fit=crop&w=900&q=80"
+  },
+
+  {
+    id: 6,
+    name: "Blush Kurta Co-ord",
+    category: "Kurtas",
+    fabric: "Cotton",
+    colour: "Pink",
+    price: 3400,
+    sizes: ["S","M","L","XL"],
+    occasion: ["Office","Everyday"],
+    tag: "Co-ord Set",
+    stock: true,
+    blouse: "Not applicable.",
+    description: "A modern co-ord inspired sample outfit.",
+    image: "https://images.unsplash.com/photo-1583391733981-849840e6e4d5?auto=format&fit=crop&w=900&q=80"
+  },
+
+  {
+    id: 7,
+    name: "Blue Chiffon Saree",
+    category: "Sarees",
+    fabric: "Chiffon",
+    colour: "Blue",
+    price: 3900,
+    sizes: ["Free Size"],
+    occasion: ["Wedding","Teej"],
+    tag: "Lightweight",
+    stock: true,
+    blouse: "Blouse piece status to be confirmed.",
+    description: "A lightweight drape-inspired sample design.",
+    image: "https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&w=900&q=80"
+  },
+
+  {
+    id: 8,
+    name: "Traditional Green Kurta",
+    category: "Kurtas",
+    fabric: "Cotton",
+    colour: "Green",
+    price: 2800,
+    sizes: ["S","M","L","XL"],
+    occasion: ["Teej","Everyday"],
+    tag: "Classic",
+    stock: true,
+    blouse: "Not applicable.",
+    description: "A sample traditional-inspired kurta for everyday elegance.",
+    image: "https://images.unsplash.com/photo-1583391733956-6c78276477e4?auto=format&fit=crop&w=900&q=80"
+  }
+
+];
+
+/* 02. STATE */
+
+let cart = [];
+
+let wishlist = [];
+
+let currentProduct = null;
+
+let currentCategory = "All";
+
+let currency = "NPR";
+
+let language = "en";
+
+/* 03. CURRENCY CONVERSION */
+
+const currencyRates = {
+  NPR: 1,
+  INR: 0.625,
+  USD: 0.0075
+};
+
+function money(amount) {
+
+  const converted =
+    amount * currencyRates[currency];
+
+  const symbols = {
+    NPR: "NPR ",
+    INR: "₹",
+    USD: "$"
+  };
+
+  return symbols[currency] +
+    converted.toLocaleString("en-IN", {
+      maximumFractionDigits: 2
+    });
+
+}
+
+function changeCurrency() {
+
+  currency =
+    document.getElementById("currency").value;
+
+  renderAll();
+
+}
+
+/* 04. NAVIGATION */
+
+function showPage(page) {
+
+  document.querySelectorAll(".page")
+    .forEach(section => {
+      section.classList.remove("active");
+    });
+
+  const target = document.getElementById(page);
+
+  if(target) {
+    target.classList.add("active");
+  }
+
+  document.getElementById("mobileNav")
+    .classList.remove("active");
+
+  if(page === "cart") renderCart();
+
+  if(page === "wishlist") renderWishlist();
+
+  if(page === "checkout") renderCheckout();
+
+  window.scrollTo({
+    top: 0,
+    behavior: "smooth"
+  });
+
+}
+
+function toggleMenu() {
+
+  document.getElementById("mobileNav")
+    .classList.toggle("active");
+
+}
+
+/* 05. PRODUCT CARD */
+
+function productCard(product) {
+
+  const liked = wishlist.includes(product.id);
+
+  return `
+
+    <article class="product-card">
+
+      <div class="product-image">
+
+        <img
+          src="${product.image}"
+          alt="${product.name}"
+          loading="lazy">
+
+        <span class="product-tag">
+          ${product.tag}
+        </span>
+
+        <button
+          class="wishlist-btn ${liked ? "active" : ""}"
+          onclick="toggleWishlist(${product.id})"
+          aria-label="Add to wishlist">
+
+          ${liked ? "♥" : "♡"}
+
+        </button>
+
+      </div>
+
+      <div class="product-info">
+
+        <div class="product-category">
+          ${product.fabric} · ${product.category}
+        </div>
+
+        <h3>${product.name}</h3>
+
+        <div class="product-price">
+          ${money(product.price)}
+        </div>
+
+        <div class="product-actions">
+
+          <button
+            class="btn btn-outline"
+            onclick="viewProduct(${product.id})">
+
+            View Details
+
+          </button>
+
+          <button
+            class="btn"
+            onclick="quickAdd(${product.id})">
+
+            Add +
+
+          </button>
+
+        </div>
+
+      </div>
+
+    </article>
+
+  `;
+
+}
+
+/* 06. RENDER HOME */
+
+function renderHome() {
+
+  document.getElementById("trendingProducts")
+    .innerHTML =
+    products.slice(0,4)
+      .map(productCard)
+      .join("");
+
+  document.getElementById("bestProducts")
+    .innerHTML =
+    products.slice(4,8)
+      .map(productCard)
+      .join("");
+
+}
+
+/* 07. OPEN CATEGORY */
+
+function openCategory(category) {
+
+  currentCategory = category;
+
+  document.getElementById("categoryTitle")
+    .textContent =
+    category === "All"
+      ? "Our Collections"
+      : category + " Collection";
+
+  document.getElementById("categoryDescription")
+    .textContent =
+    "Explore our " + category.toLowerCase() +
+    " selection.";
+
+  document.querySelectorAll(
+    ".categoryFilter,.fabricFilter"
+  ).forEach(input => {
+    input.checked = false;
+  });
+
+  document.getElementById("minPrice").value = "";
+
+  document.getElementById("maxPrice").value = "";
+
+  document.getElementById("colourFilter").value = "";
+
+  document.getElementById("sizeFilter").value = "";
+
+  document.getElementById("availableFilter").checked = false;
+
+  document.getElementById("sortProducts").value = "default";
+
+  applyFilters();
+
+  showPage("category");
+
+}
+
+/* 08. FILTER PRODUCTS */
+
+function applyFilters() {
+
+  const min =
+    Number(document.getElementById("minPrice").value) || 0;
+
+  const max =
+    Number(document.getElementById("maxPrice").value) || Infinity;
+
+  const colours =
+    document.getElementById("colourFilter").value;
+
+  const size =
+    document.getElementById("sizeFilter").value;
+
+  const available =
+    document.getElementById("availableFilter").checked;
+
+  const selectedCategories =
+    [...document.querySelectorAll(".categoryFilter:checked")]
+      .map(item => item.value);
+
+  const selectedFabrics =
+    [...document.querySelectorAll(".fabricFilter:checked")]
+      .map(item => item.value);
+
+  let result = products.filter(product => {
+
+    const categoryMatch =
+      currentCategory === "All" ||
+      product.category === currentCategory ||
+      product.occasion.includes(currentCategory) ||
+      (currentCategory === "New Arrivals" && product.id > 4);
+
+    const categoryFilterMatch =
+      selectedCategories.length === 0 ||
+      selectedCategories.includes(product.category);
+
+    const fabricMatch =
+      selectedFabrics.length === 0 ||
+      selectedFabrics.includes(product.fabric);
+
+    const colourMatch =
+      !colours || product.colour === colours;
+
+    const sizeMatch =
+      !size || product.sizes.includes(size);
+
+    const priceMatch =
+      product.price >= min && product.price <= max;
+
+    const availabilityMatch =
+      !available || product.stock;
+
+    return categoryMatch &&
+      categoryFilterMatch &&
+      fabricMatch &&
+      colourMatch &&
+      sizeMatch &&
+      priceMatch &&
+      availabilityMatch;
+
+  });
+
+  const sorting =
+    document.getElementById("sortProducts").value;
+
+  if(sorting === "low") {
+    result.sort((a,b) => a.price-b.price);
+  }
+
+  if(sorting === "high") {
+    result.sort((a,b) => b.price-a.price);
+  }
+
+  if(sorting === "new") {
+    result.sort((a,b) => b.id-a.id);
+  }
+
+  document.getElementById("catalogueProducts")
+    .innerHTML =
+    result.length
+      ? result.map(productCard).join("")
+      : "<p>No products match your filters.</p>";
+
+  document.getElementById("resultCount")
+    .textContent = result.length + " products found";
+
+}
+
+function resetFilters() {
+
+  document.querySelectorAll(
+    ".categoryFilter,.fabricFilter"
+  ).forEach(item => item.checked = false);
+
+  document.getElementById("minPrice").value = "";
+
+  document.getElementById("maxPrice").value = "";
+
+  document.getElementById("colourFilter").value = "";
+
+  document.getElementById("sizeFilter").value = "";
+
+  document.getElementById("availableFilter").checked = false;
+
+  applyFilters();
+
+}
+
+/* 09. PRODUCT DETAILS */
+
+function viewProduct(id) {
+
+  currentProduct =
+    products.find(product => product.id === id);
+
+  if(!currentProduct) return;
+
+  document.getElementById("detailImage").src =
+    currentProduct.image;
+
+  document.getElementById("detailImage").alt =
+    currentProduct.name;
+
+  document.getElementById("detailName")
+    .textContent = currentProduct.name;
+
+  document.getElementById("detailCategory")
+    .textContent = currentProduct.category;
+
+  document.getElementById("detailPrice")
+    .textContent = money(currentProduct.price);
+
+  document.getElementById("detailDescription")
+    .textContent = currentProduct.description;
+
+  document.getElementById("detailFabric")
+    .textContent =
+    "Fabric: " + currentProduct.fabric +
+    ". Actual composition should be verified against inventory.";
+
+  document.getElementById("detailBlouse")
+    .textContent = currentProduct.blouse;
+
+  document.getElementById("detailQuantity").value = 1;
+
+  document.getElementById("stitching").value = "0";
+
+  document.getElementById("detailSizes")
+    .innerHTML =
+    currentProduct.sizes.map(size => `
+      <button onclick="selectSize(this,'${size}')">
+        ${size}
+      </button>
+    `).join("");
+
+  document.getElementById("detailColours")
+    .innerHTML = `
+      <button class="selected">
+        ${currentProduct.colour}
+      </button>
+    `;
+
+  showPage("product");
+
+}
+
+let selectedSize = "Free Size";
+
+function selectSize(button,size) {
+
+  document.querySelectorAll("#detailSizes button")
+    .forEach(item => item.classList.remove("selected"));
+
+  button.classList.add("selected");
+
+  selectedSize = size;
+
+}
+
+/* 10. CART FUNCTIONS */
+
+function quickAdd(id) {
+
+  const product = products.find(item => item.id === id);
+
+  if(!product || !product.stock) {
+    alert("This product is currently unavailable.");
+    return;
+  }
+
+  addToCart(product,1,"Free Size",0);
+
+}
+
+function addCurrentProduct() {
+
+  if(!currentProduct) return;
+
+  const quantity = Math.max(
+    1,
+    Math.min(10,
+      Number(document.getElementById("detailQuantity").value) || 1
+    )
+  );
+
+  const stitching =
+    Number(document.getElementById("stitching").value);
+
+  addToCart(
+    currentProduct,
+    quantity,
+    selectedSize,
+    stitching
+  );
+
+  showPage("cart");
+
+}
+
+function addToCart(product,quantity,size,stitching) {
+
+  const key =
+    product.id + "-" + size + "-" + stitching;
+
+  const existing =
+    cart.find(item => item.key === key);
+
+  if(existing) {
+    existing.quantity += quantity;
+  } else {
+    cart.push({
+      key,
+      id: product.id,
+      name: product.name,
+      image: product.image,
+      price: product.price,
+      quantity,
+      size,
+      stitching
+    });
+  }
+
+  updateCartCount();
+
+}
+
+function updateCartCount() {
+
+  const count =
+    cart.reduce((total,item) =>
+      total + item.quantity,0);
+
+  document.getElementById("cartCount")
+    .textContent = count;
+
+}
+
+function cartSubtotal() {
+
+  return cart.reduce((total,item) =>
+    total +
+    (item.price + item.stitching) * item.quantity,0);
+
+}
+
+function renderCart() {
+
+  const container =
+    document.getElementById("cartItems");
+
+  if(cart.length === 0) {
+
+    container.innerHTML = `
+      <div class="content-card">
+        <h2>Your bag is waiting.</h2>
+        <p>Explore our collections and discover something beautiful.</p>
+        <button class="btn"
+          onclick="showPage('home')">
+          Continue Shopping
+        </button>
+      </div>
+    `;
+
+  } else {
+
+    container.innerHTML = cart.map(item => `
+
+      <div class="cart-item">
+
+        <img src="${item.image}" alt="${item.name}">
+
+        <div>
+
+          <h3>${item.name}</h3>
+
+          <p>${item.size}</p>
+
+          <p>${money(item.price + item.stitching)}</p>
+
+          <div class="quantity-control">
+
+            <button onclick="changeQuantity('${item.key}',-1)">
+              -
+            </button>
+
+            <span>${item.quantity}</span>
+
+            <button onclick="changeQuantity('${item.key}',1)">
+              +
+            </button>
+
+            <button onclick="removeItem('${item.key}')">
+              Remove
+            </button>
+
+          </div>
+
+        </div>
+
+        <strong>
+          ${money((item.price+item.stitching)*item.quantity)}
+        </strong>
+
+      </div>
+
+    `).join("");
+
+  }
+
+  document.getElementById("cartSubtotal")
+    .textContent = money(cartSubtotal());
+
+  document.getElementById("cartTotal")
+    .textContent = money(cartSubtotal());
+
+  document.getElementById("cartShipping")
+    .textContent = "Calculated at checkout";
+
+}
+
+function changeQuantity(key,change) {
+
+  const item = cart.find(i => i.key === key);
+
+  if(!item) return;
+
+  item.quantity += change;
+
+  if(item.quantity <= 0) {
+    cart = cart.filter(i => i.key !== key);
+  }
+
+  updateCartCount();
+
+  renderCart();
+
+}
+
+function removeItem(key) {
+
+  cart = cart.filter(item => item.key !== key);
+
+  updateCartCount();
+
+  renderCart();
+
+}
+
+/* 11. CHECKOUT */
+
+function goCheckout() {
+
+  if(cart.length === 0) {
+    alert("Your shopping bag is empty.");
+    return;
+  }
+
+  showPage("checkout");
+
+}
+
+function renderCheckout() {
+
+  document.getElementById("checkoutItems")
+    .innerHTML = cart.map(item => `
+
+      <div class="summary-line">
+
+        <span>
+          ${item.name} × ${item.quantity}
+        </span>
+
+        <strong>
+          ${money((item.price+item.stitching)*item.quantity)}
+        </strong>
+
+      </div>
+
+    `).join("");
+
+  document.getElementById("checkoutSubtotal")
+    .textContent = money(cartSubtotal());
+
+  document.getElementById("checkoutTotal")
+    .textContent = money(cartSubtotal());
+
+}
+
+function placeOrder(event) {
+
+  event.preventDefault();
+
+  if(cart.length === 0) {
+    alert("Your shopping bag is empty.");
+    return;
+  }
+
+  const payment =
+    document.querySelector('input[name="payment"]:checked');
+
+  if(!payment) {
+    alert("Please select a payment method.");
+    return;
+  }
+
+  alert(
+    "Demo checkout only.\n\n" +
+    "Your order has NOT been submitted or paid.\n" +
+    "Connect a secure order backend and payment gateway " +
+    "before accepting real orders."
+  );
+
+}
+
+/* 12. WISHLIST */
+
+function toggleWishlist(id) {
+
+  if(wishlist.includes(id)) {
+
+    wishlist =
+      wishlist.filter(item => item !== id);
+
+  } else {
+
+    wishlist.push(id);
+
+  }
+
+  renderAll();
+
+}
+
+function addCurrentWishlist() {
+
+  if(!currentProduct) return;
+
+  if(!wishlist.includes(currentProduct.id)) {
+    wishlist.push(currentProduct.id);
+  }
+
+  renderAll();
+
+  alert("Added to wishlist.");
+
+}
+
+function renderWishlist() {
+
+  const result = products.filter(product =>
+    wishlist.includes(product.id));
+
+  document.getElementById("wishlistProducts")
+    .innerHTML =
+    result.length
+      ? result.map(productCard).join("")
+      : "<p>Your wishlist is currently empty.</p>";
+
+}
+
+/* 13. LANGUAGE TOGGLE */
+
+function changeLanguage() {
+
+  language =
+    document.getElementById("language").value;
+
+  if(language === "ne") {
+
+    document.querySelector(".hero h1")
+      .innerHTML = "परम्परा,<br>आजको शैली।";
+
+    document.querySelector(".hero p")
+      .textContent =
+      "साडी, कुर्ता र परम्परागत पहिरनको सुन्दर संसारमा स्वागत छ।";
+
+    document.querySelector(".section-heading h2")
+      .textContent = "आफ्नो शैली रोज्नुहोस्";
+
+  } else {
+
+    document.querySelector(".hero h1")
+      .innerHTML = "Heritage,<br>Worn Today.";
+
+    document.querySelector(".hero p")
+      .textContent =
+      "Discover timeless sarees, beautiful kurtas and thoughtfully chosen pieces that celebrate the richness of South Asian style.";
+
+    document.querySelector(".section-heading h2")
+      .textContent = "Shop by Category";
+
+  }
+
+}
+
+/* 14. NEWSLETTER */
+
+function subscribe(event) {
+
+  event.preventDefault();
+
+  const email =
+    document.getElementById("newsletterEmail").value;
+
+  alert(
+    "Thank you for your interest, " + email +
+    ". Newsletter service needs to be connected."
+  );
+
+  event.target.reset();
+
+}
+
+/* 15. CONTACT */
+
+function contactSubmit(event) {
+
+  event.preventDefault();
+
+  alert(
+    "Thank you for your enquiry. " +
+    "Connect a contact backend to receive submissions."
+  );
+
+  event.target.reset();
+
+}
+
+/* 16. TRACKING */
+
+function trackOrder(event) {
+
+  event.preventDefault();
+
+  document.getElementById("trackingResult")
+    .innerHTML = `
+
+      <div class="content-card">
+
+        <h3>Tracking service not connected</h3>
+
+        <p>
+          Live order tracking will become available after
+          connecting the store's order management system.
+        </p>
+
+      </div>
+
+    `;
+
+}
+
+/* 17. RENDER ALL */
+
+function renderAll() {
+
+  renderHome();
+
+  renderCart();
+
+  renderWishlist();
+
+  if(
+    document.getElementById("category").classList.contains("active")
+  ) {
+    applyFilters();
+  }
+
+  updateCartCount();
+
+}
+
+/* 18. INITIALIZE */
+
+document.addEventListener("DOMContentLoaded",function() {
+
+  renderAll();
+
+  selectedSize = "Free Size";
+
+});
+
+</script>
+
+</body>
+</html>
